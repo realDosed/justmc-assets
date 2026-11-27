@@ -3249,7 +3249,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 16,
+    "slot": 17,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3263,7 +3263,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 9,
+    "slot": 10,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3277,7 +3277,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 8,
+    "slot": 9,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3304,7 +3304,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 11,
+    "slot": 12,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3322,7 +3322,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 10,
+    "slot": 11,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3338,7 +3338,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 6,
+    "slot": 7,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3352,7 +3352,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 2,
+    "slot": 4,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3446,7 +3446,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 3,
+    "slot": 5,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -3460,7 +3460,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 7,
+    "slot": 8,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3487,7 +3487,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 17,
+    "slot": 18,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3515,7 +3515,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 24,
+    "slot": 25,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3538,12 +3538,37 @@
     ]
   },
   {
+    "id": "entity_set_ai",
+    "name": "set_ai",
+    "object": "entity",
+    "category": "entity",
+    "subcategory": "goals",
+    "slot": 0,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "ai",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          13
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "TRUE"
+      }
+    ]
+  },
+  {
     "id": "entity_set_allay_dancing",
     "name": "set_allay_dancing",
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 21,
+    "slot": 22,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3571,7 +3596,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 5,
+    "slot": 1,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3599,7 +3624,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 4,
+    "slot": 6,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3628,7 +3653,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 13,
+    "slot": 14,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3665,7 +3690,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 23,
+    "slot": 24,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3693,7 +3718,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 0,
+    "slot": 2,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3768,7 +3793,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 19,
+    "slot": 20,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3796,7 +3821,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 18,
+    "slot": 19,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3824,7 +3849,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 20,
+    "slot": 21,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3857,7 +3882,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 14,
+    "slot": 15,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3884,7 +3909,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 1,
+    "slot": 3,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3914,7 +3939,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 22,
+    "slot": 23,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3942,7 +3967,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 12,
+    "slot": 13,
     "page": 1,
     "type": "basic",
     "args": [
@@ -3970,7 +3995,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "goals",
-    "slot": 15,
+    "slot": 16,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6461,7 +6486,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 44,
+    "slot": 43,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -6476,8 +6501,8 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 0,
-    "page": 2,
+    "slot": 44,
+    "page": 1,
     "type": "basic",
     "args": [
       {
@@ -6543,7 +6568,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 1,
+    "slot": 0,
     "page": 2,
     "type": "basic",
     "args": [
@@ -6610,7 +6635,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 43,
+    "slot": 42,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6639,7 +6664,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 17,
+    "slot": 16,
     "page": 1,
     "type": "basic",
     "args": [],
@@ -6656,7 +6681,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 11,
+    "slot": 10,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6679,37 +6704,12 @@
     ]
   },
   {
-    "id": "entity_set_ai",
-    "name": "set_ai",
-    "object": "entity",
-    "category": "entity",
-    "subcategory": "settings",
-    "slot": 2,
-    "page": 1,
-    "type": "basic",
-    "args": [
-      {
-        "id": "ai",
-        "plural": false,
-        "type": "enum",
-        "valueSlots": [
-          13
-        ],
-        "values": [
-          "TRUE",
-          "FALSE"
-        ],
-        "defaultValue": "TRUE"
-      }
-    ]
-  },
-  {
     "id": "entity_set_angry",
     "name": "set_angry",
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 20,
+    "slot": 19,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6756,7 +6756,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 10,
+    "slot": 9,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6781,7 +6781,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 32,
+    "slot": 31,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6809,7 +6809,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 18,
+    "slot": 17,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6837,7 +6837,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 14,
+    "slot": 13,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6867,7 +6867,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 6,
+    "slot": 5,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6892,7 +6892,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 34,
+    "slot": 33,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6920,7 +6920,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 35,
+    "slot": 34,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6950,7 +6950,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 36,
+    "slot": 35,
     "page": 1,
     "type": "basic",
     "args": [
@@ -6980,7 +6980,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 23,
+    "slot": 22,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7057,7 +7057,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 5,
+    "slot": 4,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7082,7 +7082,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 4,
+    "slot": 3,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7107,7 +7107,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 40,
+    "slot": 39,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7132,7 +7132,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 28,
+    "slot": 27,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7165,7 +7165,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 25,
+    "slot": 24,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7193,7 +7193,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 6,
+    "slot": 5,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7243,7 +7243,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 4,
+    "slot": 3,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7273,7 +7273,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 3,
+    "slot": 2,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7298,7 +7298,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 2,
+    "slot": 1,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7336,7 +7336,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 24,
+    "slot": 23,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7361,7 +7361,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 7,
+    "slot": 6,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7386,7 +7386,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 27,
+    "slot": 26,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7413,7 +7413,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 7,
+    "slot": 6,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7441,7 +7441,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 19,
+    "slot": 18,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7469,7 +7469,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 42,
+    "slot": 41,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7651,7 +7651,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 8,
+    "slot": 7,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7676,7 +7676,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 29,
+    "slot": 28,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7723,7 +7723,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 33,
+    "slot": 32,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7751,7 +7751,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 39,
+    "slot": 38,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7780,7 +7780,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 41,
+    "slot": 40,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7805,7 +7805,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 5,
+    "slot": 4,
     "page": 2,
     "type": "basic",
     "args": [
@@ -7846,7 +7846,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 38,
+    "slot": 37,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7870,7 +7870,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 21,
+    "slot": 20,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7898,7 +7898,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 22,
+    "slot": 21,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7942,12 +7942,37 @@
     "deprecated": true
   },
   {
+    "id": "entity_set_should_burn_in_day",
+    "name": "set_should_burn_in_day",
+    "object": "entity",
+    "category": "entity",
+    "subcategory": "settings",
+    "slot": 7,
+    "page": 2,
+    "type": "basic",
+    "args": [
+      {
+        "id": "should_burn",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          13
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "FALSE"
+      }
+    ]
+  },
+  {
     "id": "entity_set_silenced",
     "name": "set_silenced",
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 3,
+    "slot": 2,
     "page": 1,
     "type": "basic",
     "args": [
@@ -7972,7 +7997,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 9,
+    "slot": 8,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8004,7 +8029,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 12,
+    "slot": 11,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8033,7 +8058,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 31,
+    "slot": 30,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8066,7 +8091,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 26,
+    "slot": 25,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8098,7 +8123,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 30,
+    "slot": 29,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8140,7 +8165,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 16,
+    "slot": 15,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8203,7 +8228,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 15,
+    "slot": 14,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8230,7 +8255,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 13,
+    "slot": 12,
     "page": 1,
     "type": "basic",
     "args": [
@@ -8260,7 +8285,7 @@
     "object": "entity",
     "category": "entity",
     "subcategory": "settings",
-    "slot": 37,
+    "slot": 36,
     "page": 1,
     "type": "basic",
     "args": [
@@ -22808,8 +22833,7 @@
           31,
           32,
           33,
-          34,
-          35
+          34
         ],
         "defaultValue": []
       },
@@ -24393,7 +24417,7 @@
     "name": "send_hover",
     "object": "player",
     "category": "player",
-    "subcategory": "communication",
+    "subcategory": null,
     "type": "basic",
     "args": [
       {
@@ -24421,7 +24445,7 @@
         "defaultValue": ""
       }
     ],
-    "unused": true
+    "deprecated": true
   },
   {
     "id": "player_send_message",
@@ -24492,7 +24516,7 @@
     "name": "send_minimessage",
     "object": "player",
     "category": "player",
-    "subcategory": "communication",
+    "subcategory": null,
     "type": "basic",
     "args": [
       {
@@ -24508,7 +24532,7 @@
         "defaultValue": ""
       }
     ],
-    "unused": true
+    "deprecated": true
   },
   {
     "id": "player_send_title",
@@ -31163,19 +31187,6 @@
         }
       },
       {
-        "id": "step",
-        "plural": false,
-        "type": "number",
-        "valueSlots": [
-          18
-        ],
-        "descriptionSlots": [
-          27
-        ],
-        "numberType": "double",
-        "defaultValue": 0
-      },
-      {
         "id": "locations",
         "plural": true,
         "type": "location",
@@ -31211,6 +31222,20 @@
           34
         ],
         "defaultValue": []
+      },
+      {
+        "id": "step",
+        "plural": false,
+        "type": "number",
+        "valueSlots": [
+          18
+        ],
+        "descriptionSlots": [
+          27
+        ],
+        "numberType": "double",
+        "defaultValue": 0,
+        "min": 0
       },
       {
         "id": "rotation",
@@ -46592,6 +46617,42 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      },
+      {
+        "id": "easing",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          17
+        ],
+        "values": [
+          "NONE",
+          "EASE_IN_SINE",
+          "EASE_OUT_SINE",
+          "EASE_IN_OUT_SINE",
+          "EASE_IN_QUAD",
+          "EASE_OUT_QUAD",
+          "EASE_IN_OUT_QUAD",
+          "EASE_IN_CUBIC",
+          "EASE_OUT_CUBIC",
+          "EASE_IN_OUT_CUBIC",
+          "EASE_IN_EXPO",
+          "EASE_OUT_EXPO",
+          "EASE_IN_OUT_EXPO",
+          "EASE_IN_CIRC",
+          "EASE_OUT_CIRC",
+          "EASE_IN_OUT_CIRC",
+          "EASE_IN_BACK",
+          "EASE_OUT_BACK",
+          "EASE_IN_OUT_BACK",
+          "EASE_IN_ELASTIC",
+          "EASE_OUT_ELASTIC",
+          "EASE_IN_OUT_ELASTIC",
+          "EASE_IN_BOUNCE",
+          "EASE_OUT_BOUNCE",
+          "EASE_IN_OUT_BOUNCE"
+        ],
+        "defaultValue": "NONE"
       }
     ]
   },
@@ -51232,7 +51293,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 6,
+    "slot": 7,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51297,7 +51358,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 10,
+    "slot": 11,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51353,7 +51414,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 16,
+    "slot": 17,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51412,7 +51473,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 15,
+    "slot": 16,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51471,7 +51532,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 17,
+    "slot": 18,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51530,7 +51591,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 19,
+    "slot": 20,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51602,7 +51663,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 20,
+    "slot": 21,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51656,12 +51717,52 @@
     ]
   },
   {
+    "id": "set_variable_get_random_vector",
+    "name": "get_random_vector",
+    "object": "variable",
+    "category": "set_variable",
+    "subcategory": "vector",
+    "slot": 1,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "variable",
+        "plural": false,
+        "type": "variable",
+        "valueSlots": [
+          13
+        ],
+        "descriptionSlots": [
+          22
+        ],
+        "defaultValue": {
+          "name": "default",
+          "scope": "LOCAL"
+        }
+      },
+      {
+        "id": "normalize",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          15
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "TRUE"
+      }
+    ]
+  },
+  {
     "id": "set_variable_get_vector_all_components",
     "name": "get_vector_all_components",
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 4,
+    "slot": 5,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51734,7 +51835,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 2,
+    "slot": 3,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51797,7 +51898,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 3,
+    "slot": 4,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51854,7 +51955,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 1,
+    "slot": 2,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51893,7 +51994,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 8,
+    "slot": 9,
     "page": 1,
     "type": "basic",
     "args": [
@@ -51949,7 +52050,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 18,
+    "slot": 19,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52008,7 +52109,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 14,
+    "slot": 15,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52064,7 +52165,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 13,
+    "slot": 14,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52136,7 +52237,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 11,
+    "slot": 12,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52219,7 +52320,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 12,
+    "slot": 13,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52304,7 +52405,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 5,
+    "slot": 6,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52374,7 +52475,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 9,
+    "slot": 10,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52430,7 +52531,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 7,
+    "slot": 8,
     "page": 1,
     "type": "basic",
     "args": [
@@ -52561,7 +52662,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "vector",
-    "slot": 21,
+    "slot": 22,
     "page": 1,
     "type": "basic",
     "args": [
@@ -53078,7 +53179,7 @@
     "object": "variable",
     "category": "set_variable",
     "subcategory": "world",
-    "slot": 19,
+    "slot": 18,
     "page": 1,
     "type": "basic",
     "args": [
@@ -53597,13 +53698,240 @@
     ]
   },
   {
+    "id": "set_variable_raycast_result",
+    "name": "raycast_result",
+    "object": "variable",
+    "category": "set_variable",
+    "subcategory": "world",
+    "slot": 19,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "start",
+        "plural": false,
+        "type": "location",
+        "valueSlots": [
+          1
+        ],
+        "descriptionSlots": [
+          0
+        ],
+        "defaultValue": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "pitch": 0
+        }
+      },
+      {
+        "id": "distance",
+        "plural": false,
+        "type": "number",
+        "valueSlots": [
+          10
+        ],
+        "descriptionSlots": [
+          9
+        ],
+        "numberType": "double",
+        "defaultValue": 0,
+        "min": 0,
+        "max": 512
+      },
+      {
+        "id": "size",
+        "plural": false,
+        "type": "number",
+        "valueSlots": [
+          19
+        ],
+        "descriptionSlots": [
+          18
+        ],
+        "numberType": "double",
+        "defaultValue": 0
+      },
+      {
+        "id": "block_filter",
+        "plural": true,
+        "type": "block",
+        "valueSlots": [
+          27,
+          28,
+          29,
+          30,
+          36,
+          37,
+          38,
+          39
+        ],
+        "descriptionSlots": [
+          45,
+          46,
+          47
+        ],
+        "defaultValue": []
+      },
+      {
+        "id": "entity_filter",
+        "plural": true,
+        "type": "text",
+        "valueSlots": [
+          32,
+          33,
+          34,
+          35,
+          41,
+          42,
+          43,
+          44
+        ],
+        "descriptionSlots": [
+          51,
+          52,
+          53
+        ],
+        "defaultValue": [
+          ""
+        ]
+      },
+      {
+        "id": "hit_location",
+        "plural": false,
+        "type": "variable",
+        "valueSlots": [
+          12
+        ],
+        "descriptionSlots": [
+          21
+        ],
+        "defaultValue": {
+          "name": "default",
+          "scope": "LOCAL"
+        }
+      },
+      {
+        "id": "hit_block_location",
+        "plural": false,
+        "type": "variable",
+        "valueSlots": [
+          13
+        ],
+        "descriptionSlots": [
+          22
+        ],
+        "defaultValue": {
+          "name": "default",
+          "scope": "LOCAL"
+        }
+      },
+      {
+        "id": "hit_block_face",
+        "plural": false,
+        "type": "variable",
+        "valueSlots": [
+          14
+        ],
+        "descriptionSlots": [
+          23
+        ],
+        "defaultValue": {
+          "name": "default",
+          "scope": "LOCAL"
+        }
+      },
+      {
+        "id": "hit_entity_uuid",
+        "plural": false,
+        "type": "variable",
+        "valueSlots": [
+          15
+        ],
+        "descriptionSlots": [
+          24
+        ],
+        "defaultValue": {
+          "name": "default",
+          "scope": "LOCAL"
+        }
+      },
+      {
+        "id": "collision_mode",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          8
+        ],
+        "values": [
+          "ONLY_BLOCKS",
+          "BLOCKS_AND_ENTITIES",
+          "ONLY_ENTITIES"
+        ],
+        "defaultValue": "ONLY_BLOCKS"
+      },
+      {
+        "id": "ignore_passable_blocks",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          17
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "TRUE"
+      },
+      {
+        "id": "fluid_collision_mode",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          26
+        ],
+        "values": [
+          "NEVER",
+          "SOURCE_ONLY",
+          "ALWAYS"
+        ],
+        "defaultValue": "NEVER"
+      },
+      {
+        "id": "invert_block_filter",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          48
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "FALSE"
+      },
+      {
+        "id": "invert_entity_filter",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          50
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "FALSE"
+      }
+    ]
+  },
+  {
     "id": "set_variable_ray_trace_result",
     "name": "ray_trace_result",
     "object": "variable",
     "category": "set_variable",
-    "subcategory": "world",
-    "slot": 18,
-    "page": 1,
+    "subcategory": null,
     "type": "basic",
     "args": [
       {
@@ -53797,7 +54125,8 @@
         ],
         "defaultValue": []
       }
-    ]
+    ],
+    "deprecated": true
   },
   {
     "id": "start_process",

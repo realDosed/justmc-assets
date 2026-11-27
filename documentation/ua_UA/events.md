@@ -35,11 +35,13 @@
 | ![enderman_escape](../../icons/events/enderman_escape.png) | enderman_escape | Ендермен тікає | Виконує код, коли Ендермен телепортується, щоб уникнути чого-небудь. | entity | true |  |  |  |
 | ![entity_bell_ring](../../icons/events/entity_bell_ring.png) | entity_bell_ring | Істота дзвонить у дзвоник | Виконує код, коли істота дзвонить у дзвоник. | entity | true |  |  |  |
 | ![entity_block_break_progress_update](../../icons/events/entity_block_break_progress_update.png) | entity_block_break_progress_update | Оновлення статусу поломки блока | Виконує код, коли істота оновлює статус поломки блока. | entity | false | Зомбі |  |  |
+| ![entity_change_block](../../icons/events/entity_change_block.png) | entity_change_block | creative_plus.trigger.entity_change_block.name | creative_plus.trigger.entity_change_block.description | entity | true |  |  |  |
 | ![entity_combust](../../icons/events/entity_combust.png) | entity_combust | Істота загорілася | Виконує код, коли істота загоряється. | entity | true |  |  |  |
 | ![entity_damage_entity](../../icons/events/entity_damage_entity.png) | entity_damage_entity | Моб наносить урон гравцю | Виконує код, коли моб наносить урон іншому мобу. | entity | true |  |  |  |
 | ![entity_damage_player](../../icons/events/entity_damage_player.png) | entity_damage_player | Істота ранить гравця | Виконує код, коли істота ранить гравця. | player | true |  |  |  |
 | ![entity_death](../../icons/events/entity_death.png) | entity_death | Смерть істоті | Виконує код, коли істота вмерла. | entity | true |  |  |  |
 | ![entity_drop_item](../../icons/events/entity_drop_item.png) | entity_drop_item | Істота викидає предмет | Виконує код, коли істота викидає предмет. | entity | true |  |  |  |
+| ![entity_enters_reactable_block](../../icons/events/entity_enters_reactable_block.png) | entity_enters_reactable_block | creative_plus.trigger.entity_enters_reactable_block.name | creative_plus.trigger.entity_enters_reactable_block.description | entity | true |  |  |  |
 | ![entity_equipment_changed](../../icons/events/entity_equipment_changed.png) | entity_equipment_changed | Істота змінює екіпірування | Виконує код, коли екіпірування істоти змінюється. | entity | false |  | Подія виникає після зміни атрибутів або зачарувань будь-якої з частин екіпірування. |  |
 | ![entity_explode](../../icons/events/entity_explode.png) | entity_explode | Істота вибухає | Виконує код, коли істота вибухає. | entity | true |  |  |  |
 | ![entity_explosion](../../icons/events/entity_explosion.png) | entity_explosion | Істота вирішила вибухнути | Виконує код, коли істота вирішила вибухнути. | entity | true |  |  |  |
@@ -57,6 +59,7 @@
 | ![entity_start_gliding](../../icons/events/entity_start_gliding.png) | entity_start_gliding | Істота починає летіти на елітрах | Виконує код, коли істота починає летіти на елітрах. | entity | true |  |  |  |
 | ![entity_stop_gliding](../../icons/events/entity_stop_gliding.png) | entity_stop_gliding | Істота перестає летіти на елітрах | Виконує код, коли істота перестає летіти на елітрах. | entity | true |  |  |  |
 | ![entity_take_damage](../../icons/events/entity_take_damage.png) | entity_take_damage | Істота отримує урон | Виконує код, коли істота отримує урон. | entity | true |  |  |  |
+| ![entity_target](../../icons/events/entity_target.png) | entity_target | creative_plus.trigger.entity_target.name | creative_plus.trigger.entity_target.description | entity | true |  |  |  |
 | ![entity_teleport](../../icons/events/entity_teleport.png) | entity_teleport | Істота телепортується | Виконує код, коли істота телепортується. | entity | true |  |  |  |
 | ![entity_transform](../../icons/events/entity_transform.png) | entity_transform | Сутність замінюється іншою сутністю | Виконує код, коли сутність замінюється іншою сутністю. | entity | true |  |  |  |
 | ![entity_unleash_event](../../icons/events/entity_unleash_event.png) | entity_unleash_event | Істота відв'язалась | Виконує код, коли істота відв'язується від повідка. | entity | true |  |  |  |
@@ -66,8 +69,8 @@
 | ![fishing_hook_state_change](../../icons/events/fishing_hook_state_change.png) | fishing_hook_state_change | Поплавок вудки змінює стан | Виконує код, коли поплавок вудки змінює свій стан. | entity | false | Поплавком вудки |  |  |
 | ![fluid_level_change](../../icons/events/fluid_level_change.png) | fluid_level_change | Зміна рівню води | Виконує код, коли змінюється рівень води у блоці. | world | true |  |  |  |
 | ![furnace_burn](../../icons/events/furnace_burn.png) | furnace_burn | Піч використовує паливо | Виконує код, коли піч використовує предмет як паливо. | world | true | Печами<br/>Доменними печами<br/>Коптильнями |  |  |
-| ![furnace_smelt](../../icons/events/furnace_smelt.png) | furnace_smelt | Піч закінчила плавку | Виконує код, коли піч закінчує плавку. | world | true | Печами<br/>Доменними печами<br/>Коптильнями |  |  |
-| ![furnace_start_smelt](../../icons/events/furnace_start_smelt.png) | furnace_start_smelt | Піч почала плавку | Виконує код, коли піч починає плавку. | world | false | Печами<br/>Доменними печами<br/>Коптильнями |  |  |
+| ![furnace_smelt](../../icons/events/furnace_smelt.png) | furnace_smelt | Піч закінчила плавку | Виконує код, коли піч закінчує плавку. | world | true | Печами<br/>Доменними печами<br/>Коптильнями<br/>creative_plus.trigger.furnace_smelt.work_with.campfire |  |  |
+| ![furnace_start_smelt](../../icons/events/furnace_start_smelt.png) | furnace_start_smelt | Піч почала плавку | Виконує код, коли піч починає плавку. | world | false | Печами<br/>Доменними печами<br/>Коптильнями<br/>creative_plus.trigger.furnace_start_smelt.work_with.campfire<br/>creative_plus.trigger.furnace_start_smelt.work_with.brewing_stand |  |  |
 | ![goat_ram_entity](../../icons/events/goat_ram_entity.png) | goat_ram_entity | Коза таранить сутність | Виконує код, коли коза таранить сутність. | entity | true |  |  |  |
 | ![hanging_break](../../icons/events/hanging_break.png) | hanging_break | Ламанная істоті, що висить | Виконує код, коли ламається істота, що висить (картина, рамка). | entity | true | Рамками<br/>Картинами<br/>Повідками |  |  |
 | ![hopper_pickup_item](../../icons/events/hopper_pickup_item.png) | hopper_pickup_item | Лійка підбирає предмет | Виконує код, коли лійка підбирає предмет. | entity | true |  | Щоб вибрати предмет як істоту, використовуйте ціль "Жертва". |  |
@@ -88,6 +91,7 @@
 | ![player_block_dispense_loot](../../icons/events/player_block_dispense_loot.png) | player_block_dispense_loot | Гравець змушує блок викинути лут | Виконує код, коли гравець змушує блок викинути лут. | player | true | Скарбницями |  |  |
 | ![player_break_block](../../icons/events/player_break_block.png) | player_break_block | Гравець ламає блок | Виконує код, коли гравець ламає блок. | player | true |  | За замовчуванням ця подія скасована, якщо гравець, перебуваючи в творчому режимі, ламає блок, тримаючи в руці меч або тризуб. |  |
 | ![player_break_item](../../icons/events/player_break_item.png) | player_break_item | Гравець ламає предмет | Виконує код, коли гравець ламає предмет. | player | false |  |  |  |
+| ![player_change_block](../../icons/events/player_change_block.png) | player_change_block | creative_plus.trigger.player_change_block.name | creative_plus.trigger.player_change_block.description | player | true |  |  |  |
 | ![player_change_slot](../../icons/events/player_change_slot.png) | player_change_slot | Гравець змінює слот | Виконує код, коли гравець змінює слот. | player | true |  |  |  |
 | ![player_chat](../../icons/events/player_chat.png) | player_chat | Гравець пише повідомлення до чату | Виконує код, гравець пише повідомлення до чату. | player | true |  |  |  |
 | ![player_click_inventory](../../icons/events/player_click_inventory.png) | player_click_inventory | Гравець кликає у інвентарі | Виконує код, коли гравець кликає у інвентарі. | player | true |  | За замовчуванням ця подія скасована, якщо гравець знаходиться в режимі спостерігача. |  |
@@ -108,6 +112,7 @@
 | ![player_drop_item](../../icons/events/player_drop_item.png) | player_drop_item | Игрок выбрасывает предмет | Виконує код, коли гравець викидає предмет. | player | true |  |  |  |
 | ![player_edit_book](../../icons/events/player_edit_book.png) | player_edit_book | Гравець змінює книгу | Виконує код, коли гравець редагує чи підписує книгу з пером. | player | true |  |  |  |
 | ![player_enchant_item](../../icons/events/player_enchant_item.png) | player_enchant_item | Гравець зачаровує предмет | Виконує код, коли гравець зачаровує предмет. | player | true | Столами зачарування |  |  |
+| ![player_enters_reactable_block](../../icons/events/player_enters_reactable_block.png) | player_enters_reactable_block | creative_plus.trigger.player_enters_reactable_block.name | creative_plus.trigger.player_enters_reactable_block.description | player | true |  |  |  |
 | ![player_equipment_changed](../../icons/events/player_equipment_changed.png) | player_equipment_changed | Гравець змінює екіпірування | Виконує код, коли екіпірування гравця змінюється. | player | false |  | Подія виникає після зміни атрибутів або зачарувань будь-якої з частин екіпірування. |  |
 | ![player_exhaustion](../../icons/events/player_exhaustion.png) | player_exhaustion | Гравець виснажується | Виконує код, коли гравець отримує виснаження. | player | true |  |  |  |
 | ![player_fail_move](../../icons/events/player_fail_move.png) | player_fail_move | Гравцю не вдалося пересунутись | Виконує код, коли гравцю не вдається пересунутися з місця. | player | false |  |  |  |
@@ -172,6 +177,7 @@
 | ![player_start_gliding](../../icons/events/player_start_gliding.png) | player_start_gliding | Гравець починає летіти на елітрах | Виконує код, коли гравець починає летіти на елітрах. | player | true |  |  |  |
 | ![player_start_spectating_entity](../../icons/events/player_start_spectating_entity.png) | player_start_spectating_entity | Гравець почав стежити за істотою | Виконує код, коли гравець почав стежити за істотою в режимі спостерігача. | player | true |  |  |  |
 | ![player_start_sprint](../../icons/events/player_start_sprint.png) | player_start_sprint | Гравець почав бігти | Виконує код, коли гравець починає бігти. | player | true |  |  |  |
+| ![player_stonecutter_recipe_select](../../icons/events/player_stonecutter_recipe_select.png) | player_stonecutter_recipe_select | creative_plus.trigger.player_stonecutter_recipe_select.name | creative_plus.trigger.player_stonecutter_recipe_select.description | player | true |  |  |  |
 | ![player_stop_flight](../../icons/events/player_stop_flight.png) | player_stop_flight | Гравець перестає літати | Виконує код, коли гарвець перестає літати. | player | true |  |  |  |
 | ![player_stop_gliding](../../icons/events/player_stop_gliding.png) | player_stop_gliding | Гравець перестає летіти на елітрах | Виконує код, коли гравець перестає летіти на елітрах. | player | true |  |  |  |
 | ![player_stop_spectating_entity](../../icons/events/player_stop_spectating_entity.png) | player_stop_spectating_entity | Гравець перестав стежити за істотою | Виконує код, коли гравець перестає стежити за істотою в режимі спостерігача. | player | true |  |  |  |

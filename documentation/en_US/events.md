@@ -35,11 +35,13 @@
 | ![enderman_escape](../../icons/events/enderman_escape.png) | enderman_escape | Enderman escapes | Runs code when an enderman teleports to escape something. | entity | true |  |  |  |
 | ![entity_bell_ring](../../icons/events/entity_bell_ring.png) | entity_bell_ring | Entity rings a bell | Runs code when an entity rings a bell. | entity | true |  |  |  |
 | ![entity_block_break_progress_update](../../icons/events/entity_block_break_progress_update.png) | entity_block_break_progress_update | Block Break Progress Update | Executes code when an entity updates the block break progress. | entity | false | Zombies |  |  |
+| ![entity_change_block](../../icons/events/entity_change_block.png) | entity_change_block | creative_plus.trigger.entity_change_block.name | creative_plus.trigger.entity_change_block.description | entity | true |  |  |  |
 | ![entity_combust](../../icons/events/entity_combust.png) | entity_combust | Entity catches fire | Executes code when an entity catches fire. | entity | true |  |  |  |
 | ![entity_damage_entity](../../icons/events/entity_damage_entity.png) | entity_damage_entity | Mob damages another mob | Runs code when a mob deals damage to another mob. | entity | true |  |  |  |
 | ![entity_damage_player](../../icons/events/entity_damage_player.png) | entity_damage_player | Entity damages a player | Executes code when the entity damages a player. | player | true |  |  |  |
 | ![entity_death](../../icons/events/entity_death.png) | entity_death | Entity dies | Executes code when an entity dies. | entity | true |  |  |  |
 | ![entity_drop_item](../../icons/events/entity_drop_item.png) | entity_drop_item | Entity drops an item | Executes code when an entity drops an item. | entity | true |  |  |  |
+| ![entity_enters_reactable_block](../../icons/events/entity_enters_reactable_block.png) | entity_enters_reactable_block | creative_plus.trigger.entity_enters_reactable_block.name | creative_plus.trigger.entity_enters_reactable_block.description | entity | true |  |  |  |
 | ![entity_equipment_changed](../../icons/events/entity_equipment_changed.png) | entity_equipment_changed | Entity changes equipment | Executes code when an entity's equipment changes. | entity | false |  | The event fires after the attributes or enchantments of any equipment piece change. |  |
 | ![entity_explode](../../icons/events/entity_explode.png) | entity_explode | Entity explodes | Runs code when an entity explodes. | entity | true |  |  |  |
 | ![entity_explosion](../../icons/events/entity_explosion.png) | entity_explosion | Entity starts exploding | Runs code when an entity starts to explode. | entity | true |  |  |  |
@@ -57,6 +59,7 @@
 | ![entity_start_gliding](../../icons/events/entity_start_gliding.png) | entity_start_gliding | Entity starts gliding with elytra | Executes code when an entity starts gliding with elytra. | entity | true |  |  |  |
 | ![entity_stop_gliding](../../icons/events/entity_stop_gliding.png) | entity_stop_gliding | Entity stops gliding with elytra | Executes code when an entity stops gliding with elytra. | entity | true |  |  |  |
 | ![entity_take_damage](../../icons/events/entity_take_damage.png) | entity_take_damage | Entity takes damage | Runs code when an entity takes damage. | entity | true |  |  |  |
+| ![entity_target](../../icons/events/entity_target.png) | entity_target | creative_plus.trigger.entity_target.name | creative_plus.trigger.entity_target.description | entity | true |  |  |  |
 | ![entity_teleport](../../icons/events/entity_teleport.png) | entity_teleport | Entity Teleports | Executes code when an entity teleports or is teleported. | entity | true |  |  |  |
 | ![entity_transform](../../icons/events/entity_transform.png) | entity_transform | Entity Transform | Triggers when an entity transforms into another entity. | entity | true |  |  |  |
 | ![entity_unleash_event](../../icons/events/entity_unleash_event.png) | entity_unleash_event | Entity Unleashed | Executes code when an entity is detached from a leash. | entity | true |  |  |  |
@@ -66,8 +69,8 @@
 | ![fishing_hook_state_change](../../icons/events/fishing_hook_state_change.png) | fishing_hook_state_change | Fishing hook changes state | Executes code when a fishing hook changes its state. | entity | false | Fishing hook |  |  |
 | ![fluid_level_change](../../icons/events/fluid_level_change.png) | fluid_level_change | Fluid Level Change | Runs code when the water level in a block changes. | world | true |  |  |  |
 | ![furnace_burn](../../icons/events/furnace_burn.png) | furnace_burn | Furnace Uses Fuel | Triggers when a furnace burns another object as fuel. | world | true | Furnaces<br/>Blast Furnaces<br/>Smokers |  |  |
-| ![furnace_smelt](../../icons/events/furnace_smelt.png) | furnace_smelt | Furnace End Smelt | Triggers when a furnace finishes smelting an item. | world | true | Furnaces<br/>Blast Furnaces<br/>Smokers |  |  |
-| ![furnace_start_smelt](../../icons/events/furnace_start_smelt.png) | furnace_start_smelt | Furnace Start Smelt | Triggers when a furnace starts smelting items. | world | false | Furnaces<br/>Blast Furnaces<br/>Smokers |  |  |
+| ![furnace_smelt](../../icons/events/furnace_smelt.png) | furnace_smelt | Furnace End Smelt | Triggers when a furnace finishes smelting an item. | world | true | Furnaces<br/>Blast Furnaces<br/>Smokers<br/>creative_plus.trigger.furnace_smelt.work_with.campfire |  |  |
+| ![furnace_start_smelt](../../icons/events/furnace_start_smelt.png) | furnace_start_smelt | Furnace Start Smelt | Triggers when a furnace starts smelting items. | world | false | Furnaces<br/>Blast Furnaces<br/>Smokers<br/>creative_plus.trigger.furnace_start_smelt.work_with.campfire<br/>creative_plus.trigger.furnace_start_smelt.work_with.brewing_stand |  |  |
 | ![goat_ram_entity](../../icons/events/goat_ram_entity.png) | goat_ram_entity | Goat Ram Entity | Triggers when a goat rams into an entity. | entity | true |  |  |  |
 | ![hanging_break](../../icons/events/hanging_break.png) | hanging_break | Hanging entity breaks | Runs code when a hanging entity breaks. | entity | true | Item frames<br/>Paintings<br/>Leashes |  |  |
 | ![hopper_pickup_item](../../icons/events/hopper_pickup_item.png) | hopper_pickup_item | Hopper Pickups Item | Runs code when the hopper picks up an item. | entity | true |  | Use the Victim target to select an item as an entity. |  |
@@ -88,6 +91,7 @@
 | ![player_block_dispense_loot](../../icons/events/player_block_dispense_loot.png) | player_block_dispense_loot | Player Causes Block to Dispense Loot | Executes code when a player causes a block to dispense loot. | player | true | Vaults |  |  |
 | ![player_break_block](../../icons/events/player_break_block.png) | player_break_block | Player breaks a block | Executes code when a player breaks a block. | player | true |  | By default, this event is cancelled if a player in creative mode breaks a block while holding a sword or trident. |  |
 | ![player_break_item](../../icons/events/player_break_item.png) | player_break_item | Player breaks an item | Executes code when a player breaks an item. | player | false |  |  |  |
+| ![player_change_block](../../icons/events/player_change_block.png) | player_change_block | creative_plus.trigger.player_change_block.name | creative_plus.trigger.player_change_block.description | player | true |  |  |  |
 | ![player_change_slot](../../icons/events/player_change_slot.png) | player_change_slot | Player changes hotbar slot | Executes code when a player changes a hotbar slot. | player | true |  |  |  |
 | ![player_chat](../../icons/events/player_chat.png) | player_chat | Player sends a message | Executes code when a player writes a message in chat. | player | true |  |  |  |
 | ![player_click_inventory](../../icons/events/player_click_inventory.png) | player_click_inventory | Player clicks in an inventory | Executes code when a player clicks in an inventory menu. | player | true |  | By default, this event is cancelled if the player is in spectator mode. |  |
@@ -108,6 +112,7 @@
 | ![player_drop_item](../../icons/events/player_drop_item.png) | player_drop_item | Player drops an item | Executes code when a player drops an item. | player | true |  |  |  |
 | ![player_edit_book](../../icons/events/player_edit_book.png) | player_edit_book | Player edit a book | Executes code when a player edits text or signs the book. | player | true |  |  |  |
 | ![player_enchant_item](../../icons/events/player_enchant_item.png) | player_enchant_item | Player enchants an item | Executes code when a player enchants an item. | player | true | Enchanting tables |  |  |
+| ![player_enters_reactable_block](../../icons/events/player_enters_reactable_block.png) | player_enters_reactable_block | creative_plus.trigger.player_enters_reactable_block.name | creative_plus.trigger.player_enters_reactable_block.description | player | true |  |  |  |
 | ![player_equipment_changed](../../icons/events/player_equipment_changed.png) | player_equipment_changed | Player changes equipment | Executes code when a player's equipment changes. | player | false |  | The event fires after the attributes or enchantments of any equipment piece change. |  |
 | ![player_exhaustion](../../icons/events/player_exhaustion.png) | player_exhaustion | Player Exhaustion | Triggers when the player gains exhaustion. | player | true |  |  |  |
 | ![player_fail_move](../../icons/events/player_fail_move.png) | player_fail_move | Player failed to move | Runs code when a player fails to move. | player | false |  |  |  |
@@ -172,6 +177,7 @@
 | ![player_start_gliding](../../icons/events/player_start_gliding.png) | player_start_gliding | Player starts gliding with elytra | Executes code when a player starts gliding with elytra. | player | true |  |  |  |
 | ![player_start_spectating_entity](../../icons/events/player_start_spectating_entity.png) | player_start_spectating_entity | Player Start Spectating Entity | Executes code, when a players in spectator mode starts spectating an entity. | player | true |  |  |  |
 | ![player_start_sprint](../../icons/events/player_start_sprint.png) | player_start_sprint | Player starts sprinting | Executes code when a player starts running. | player | true |  |  |  |
+| ![player_stonecutter_recipe_select](../../icons/events/player_stonecutter_recipe_select.png) | player_stonecutter_recipe_select | creative_plus.trigger.player_stonecutter_recipe_select.name | creative_plus.trigger.player_stonecutter_recipe_select.description | player | true |  |  |  |
 | ![player_stop_flight](../../icons/events/player_stop_flight.png) | player_stop_flight | Player stops flying | Executes code when a player stops flying. | player | true |  |  |  |
 | ![player_stop_gliding](../../icons/events/player_stop_gliding.png) | player_stop_gliding | Player stops gliding with elytra | Executes code when a player stops gliding with elytra. | player | true |  |  |  |
 | ![player_stop_spectating_entity](../../icons/events/player_stop_spectating_entity.png) | player_stop_spectating_entity | Player Stop Spectating Entity | Executes code, when a players in spectator mode stops spectating an entity. | player | true |  |  |  |

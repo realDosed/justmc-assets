@@ -1831,11 +1831,22 @@
     ]
   },
   {
+    "id": "event_new_block",
+    "type": "text",
+    "category": "event",
+    "selector": null,
+    "slot": 6,
+    "page": 3,
+    "worksWith": [
+      "player_or_entity_change_block_event"
+    ]
+  },
+  {
     "id": "url_response",
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 7,
+    "slot": 8,
     "page": 3,
     "worksWith": [
       "web_response_event"
@@ -1846,7 +1857,7 @@
     "type": "number",
     "category": "event",
     "selector": null,
-    "slot": 9,
+    "slot": 10,
     "page": 3,
     "worksWith": [
       "web_response_event"
@@ -1857,7 +1868,7 @@
     "type": "map",
     "category": "event",
     "selector": null,
-    "slot": 8,
+    "slot": 9,
     "page": 3,
     "keyType": "text",
     "valueType": "any",
@@ -1870,7 +1881,7 @@
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 6,
+    "slot": 7,
     "page": 3,
     "worksWith": [
       "web_response_event"
@@ -1881,7 +1892,7 @@
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 10,
+    "slot": 11,
     "page": 3,
     "worksWith": [
       "player_currency_event"
@@ -1892,7 +1903,7 @@
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 11,
+    "slot": 12,
     "page": 3,
     "worksWith": [
       "player_currency_event"
@@ -1903,7 +1914,7 @@
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 12,
+    "slot": 13,
     "page": 3,
     "worksWith": [
       "player_currency_event"
@@ -1914,7 +1925,7 @@
     "type": "text",
     "category": "event",
     "selector": null,
-    "slot": 13,
+    "slot": 14,
     "page": 3,
     "worksWith": [
       "player_anticheat_flag_event"
@@ -1925,10 +1936,34 @@
     "type": "number",
     "category": "event",
     "selector": null,
-    "slot": 14,
+    "slot": 15,
     "page": 3,
     "worksWith": [
       "player_anticheat_flag_event"
+    ]
+  },
+  {
+    "id": "recipe_id",
+    "type": "text",
+    "category": "event",
+    "selector": null,
+    "slot": 16,
+    "page": 3,
+    "worksWith": [
+      "craft_events",
+      "smelt_events",
+      "smithing_inventory"
+    ]
+  },
+  {
+    "id": "target_reason",
+    "type": "text",
+    "category": "event",
+    "selector": null,
+    "slot": 17,
+    "page": 3,
+    "worksWith": [
+      "entity_target_event"
     ]
   },
   {

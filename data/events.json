@@ -251,6 +251,20 @@
     "page": 1
   },
   {
+    "id": "player_change_block",
+    "category": "player",
+    "cancellable": true,
+    "slot": 18,
+    "page": 1
+  },
+  {
+    "id": "player_enters_reactable_block",
+    "category": "player",
+    "cancellable": true,
+    "slot": 19,
+    "page": 1
+  },
+  {
     "id": "player_right_click_entity",
     "category": "player",
     "cancellable": true,
@@ -540,6 +554,13 @@
     "category": "player",
     "cancellable": false,
     "slot": 5,
+    "page": 1
+  },
+  {
+    "id": "player_stonecutter_recipe_select",
+    "category": "player",
+    "cancellable": true,
+    "slot": 21,
     "page": 1
   },
   {
@@ -1301,6 +1322,27 @@
     ]
   },
   {
+    "id": "entity_target",
+    "category": "entity",
+    "cancellable": true,
+    "slot": 49,
+    "page": 1
+  },
+  {
+    "id": "entity_change_block",
+    "category": "entity",
+    "cancellable": true,
+    "slot": 50,
+    "page": 1
+  },
+  {
+    "id": "entity_enters_reactable_block",
+    "category": "entity",
+    "cancellable": true,
+    "slot": 51,
+    "page": 1
+  },
+  {
     "id": "world_start",
     "category": "world",
     "cancellable": false,
@@ -1633,7 +1675,8 @@
     "worksWith": [
       "furnace",
       "blast_furnace",
-      "smoker"
+      "smoker",
+      "campfire"
     ]
   },
   {
@@ -1645,7 +1688,9 @@
     "worksWith": [
       "furnace",
       "blast_furnace",
-      "smoker"
+      "smoker",
+      "campfire",
+      "brewing_stand"
     ]
   },
   {

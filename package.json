@@ -12,6 +12,7 @@
   "scripts": {
     "build": "rollup --bundleConfigAsCjs --config rollup.config.ts --configPlugin typescript",
     "clean": "rimraf .cache",
+    "typecheck": "tsc --noEmit -p .",
     "create:cache": "ts-node scripts/create-cache",
     "create:icons": "ts-node scripts/create-icons",
     "create:index": "ts-node scripts/create-index",
@@ -23,7 +24,7 @@
     "extract": "yarn run extract:events && yarn run extract:values && yarn run extract:actions && yarn run extract:editor-data",
     "generate:docs": "ts-node scripts/generate-docs",
     "update": "yarn run create:cache && yarn run extract && yarn run create:icons && yarn run generate:docs",
-    "generate": "yarn run update && yarn run create:index && yarn run build"
+    "generate": "yarn run typecheck && yarn run update && yarn run create:index && yarn run build"
   },
   "files": [
     "dist",
