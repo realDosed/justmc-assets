@@ -29,7 +29,8 @@ import {
   warn,
 } from './common';
 
-import { naiveActionTypeFromId } from '../src/types/Action';
+import { naiveActionTypeFromId, ActionReturn } from '../src/types/Action';
+import { ValueType, valueTypeFromInternal } from '../src/types/ValueType';
 import ActionArgument, {
   ActionArgumentTypes,
   argumentTypeFromInternal,
@@ -729,6 +730,374 @@ const getArgumentDeclarations = (content: string) =>
     ];
   });
 
+///////////////////////////////////////////////////////////////////////////////
+// Returned values: variable arguments the action writes to
+
+const escapeRegExp = (value: string) =>
+  value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+const PROPERTY_DECLARATION =
+  /^[ \t]*val\s+(\w+)\s+by\s+([a-z]+(?:[A-Z](?!ist)[a-z]*)?)(List)?\s*(?:<[^<>]*>)?\s*\(\s*"([^"]+)"/gm;
+const CLASS_DECLARATION = /\bclass\s+([A-Z]\w*)\s*(?:<[^>]*>)?\s*\(/g;
+const NON_RETURN_TYPES = new Set<string>([
+  ActionArgumentTypes.VARIABLE,
+  ActionArgumentTypes.ENUM,
+  ActionArgumentTypes.UNION,
+]);
+
+type ActionProperty = {
+  name: string;
+  id: string;
+  type: string | null;
+  plural: boolean;
+};
+
+const getActionProperties = (content: string) =>
+  matches(content, PROPERTY_DECLARATION).map<ActionProperty>(
+    ([, name, type, plural, id]) => ({
+      name,
+      id,
+      type: argumentTypeFromInternal(type),
+      plural: Boolean(plural),
+    })
+  );
+
+/** End index of the Kotlin expression starting at `start`. */
+const getExpressionEnd = (content: string, start: number) => {
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  let index = start;
+  for (; index < content.length; index++) {
+    const char = content[index];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+    if (char === '"') inString = true;
+    else if ('([{'.includes(char)) depth++;
+    else if (')]}'.includes(char)) {
+      if (depth === 0) break;
+      depth--;
+    } else if ((char === '\n' || char === ';') && depth === 0) {
+      // a statement continues on the next line with an operator, `.` or `else`
+      const rest = content.slice(index + 1).match(/^\s*(\S+)/)?.[1];
+      if (!rest || (!'.?:'.includes(rest[0]) && !/^else\b/.test(rest))) break;
+    }
+  }
+  return index;
+};
+
+/** Reads a Kotlin expression starting at `start` until the end of its statement. */
+const readExpression = (content: string, start: number) =>
+  content.slice(start, getExpressionEnd(content, start)).trim();
+
+/** The value of a `{ ... }` block: its last statement. */
+const getBlockValue = (block: string) => {
+  let last = '';
+  for (let index = 0; index < block.length; ) {
+    while (index < block.length && /[\s;]/.test(block[index])) index++;
+    if (index >= block.length) break;
+    const end = Math.max(getExpressionEnd(block, index), index + 1);
+    last = block.slice(index, end).trim();
+    index = end;
+  }
+  return last.replace(/^\w+\s*->\s*/, '');
+};
+
+/** Reads a branch value: a `{ block }` or an expression up to `stop`. */
+const readBranch = (content: string, start: number, stop?: RegExp) => {
+  while (/\s/.test(content[start] || '')) start++;
+  if (content[start] === '{') {
+    const end = readBalancedBlock(content, start, '{', '}');
+    return { value: getBlockValue(content.slice(start + 1, end)), end: end + 1 };
+  }
+  let end = getExpressionEnd(content, start);
+  const value = content.slice(start, end);
+  const stopAt = stop ? value.search(stop) : -1;
+  if (stopAt >= 0) end = start + stopAt;
+  return { value: content.slice(start, end).trim(), end };
+};
+
+/** Values of every branch of a `when`, `if`/`else` or `?.let { } ?:` expression. */
+const getBranchValues = (expression: string): string[] | null => {
+  const when = expression.match(/^when\b[^{]*\{/);
+  if (when) {
+    const open = when[0].length - 1;
+    const close = readBalancedBlock(expression, open, '{', '}');
+    const body = expression.slice(open + 1, close);
+    const values: string[] = [];
+    let depth = 0;
+    let inString = false;
+    for (let index = 0; index < body.length; index++) {
+      const char = body[index];
+      if (inString) {
+        if (char === '"' && body[index - 1] !== '\\') inString = false;
+        continue;
+      }
+      if (char === '"') inString = true;
+      else if ('([{'.includes(char)) depth++;
+      else if (')]}'.includes(char)) depth--;
+      else if (depth === 0 && char === '-' && body[index + 1] === '>') {
+        const branch = readBranch(body, index + 2);
+        values.push(branch.value);
+        index = branch.end - 1;
+      }
+    }
+    return values;
+  }
+
+  if (/^if\s*\(/.test(expression)) {
+    const open = expression.indexOf('(');
+    const close = readBalancedBlock(expression, open, '(', ')');
+    const then = readBranch(expression, close + 1, /\belse\b/);
+    const rest = expression.slice(then.end).trim();
+    if (!rest.startsWith('else')) return [then.value, 'null'];
+    const otherwise = readBranch(rest, 4).value;
+    return [then.value, ...(getBranchValues(otherwise) ?? [otherwise])];
+  }
+
+  if (/^try\s*\{/.test(expression)) {
+    const values: string[] = [];
+    let index = expression.indexOf('{');
+    while (index >= 0 && index < expression.length) {
+      const close = readBalancedBlock(expression, index, '{', '}');
+      if (close < 0) break;
+      values.push(getBlockValue(expression.slice(index + 1, close)));
+      const next = expression.slice(close + 1).match(/^\s*(?:catch\s*\([^)]*\)|finally)\s*\{/);
+      // `finally` doesn't produce the value
+      if (!next || next[0].includes('finally')) break;
+      index = close + 1 + next[0].length - 1;
+    }
+    return values;
+  }
+
+  const elvis = expression.match(/\?\.let\s*\{/);
+  if (elvis) {
+    const open = elvis.index! + elvis[0].length - 1;
+    const close = readBalancedBlock(expression, open, '{', '}');
+    if (close < 0) return null;
+    const rest = expression.slice(close + 1).trim();
+    const fallback = rest.startsWith('?:') ? rest.slice(2).trim() : 'null';
+    return [getBlockValue(expression.slice(open + 1, close)), fallback];
+  }
+
+  return null;
+};
+
+/** Names that refer to the variable `name`: itself, local copies and loop parameters. */
+const getAliases = (content: string, name: string) => {
+  const aliases = new Set([name]);
+  for (let pass = 0; pass < 2; pass++) {
+    for (const alias of [...aliases]) {
+      const n = escapeRegExp(alias);
+      const patterns = [
+        new RegExp(`\\b(?:val|var)\\s+(\\w+)\\s*=\\s*${n}\\s*(?:$|[;\\n])`, 'gm'),
+        new RegExp(`\\(\\s*${n}\\s*\\)\\s*\\{\\s*(?:\\w+\\s*,\\s*)?(\\w+)\\s*->`, 'g'),
+        new RegExp(`\\b${n}\\s*\\.\\s*forEach(?:Indexed)?\\s*\\{\\s*(?:\\w+\\s*,\\s*)?(\\w+)\\s*->`, 'g'),
+        new RegExp(`\\bfor\\s*\\(\\s*(\\w+)\\s+in\\s+${n}\\b`, 'g'),
+      ];
+      for (const pattern of patterns)
+        for (const [, aliasName] of matches(content, pattern))
+          aliases.add(aliasName);
+      if (new RegExp(`\\b${n}\\s*\\.\\s*forEach(?:Indexed)?\\s*\\{(?!\\s*(?:\\w+\\s*,\\s*)?\\w+\\s*->)`).test(content))
+        aliases.add('it');
+    }
+  }
+  return aliases;
+};
+
+/** Values written to `name` (and its aliases) through setValue / setValueCloneSmart. */
+const getWrittenValues = (content: string, name: string) => {
+  const values: string[] = [];
+  for (const alias of getAliases(content, name)) {
+    const write = new RegExp(
+      `\\b${escapeRegExp(alias)}\\b(?:\\s*\\})?(?:\\s*\\[[^\\]]*\\])?\\s*\\??\\.\\s*(setValue(?:CloneSmart)?)\\s*\\(`,
+      'g'
+    );
+    for (const match of matches(content, write)) {
+      const open = match.index! + match[0].length - 1;
+      const close = readBalancedBlock(content, open, '(', ')');
+      if (close < 0) continue;
+      const args = splitArguments(content.slice(open + 1, close));
+      // setValue(context, value) / setValueCloneSmart(with, context) { ... }
+      const value = match[1] === 'setValue' ? args[1] : args[0];
+      if (value !== undefined) values.push(value);
+    }
+  }
+  return values;
+};
+
+/** Writing "nothing" doesn't affect the returned type. */
+const EMPTY_VALUE =
+  /^(?:null|default|none|Variable\.DEFAULT_VALUE|DEFAULT_VALUE|(?:error|throw|return)\b.*|return@\w+.*)$/s;
+
+type InferredType = { types: Set<string>; unknown: boolean };
+
+const inferValueType = (
+  content: string,
+  expression: string,
+  properties: ActionProperty[],
+  depth = 0
+): InferredType => {
+  const types = new Set<string>();
+  expression = expression.trim();
+  if (EMPTY_VALUE.test(expression)) return { types, unknown: false };
+  if (depth > 12) return { types, unknown: true };
+
+  const run = expression.match(/^(?:run|with\s*\([^)]*\)|apply|let)\s*\{/);
+  if (run) {
+    const close = readBalancedBlock(expression, run[0].length - 1, '{', '}');
+    if (close === expression.length - 1)
+      return inferValueType(
+        content,
+        getBlockValue(expression.slice(run[0].length, close)),
+        properties,
+        depth + 1
+      );
+  }
+
+  const branches = getBranchValues(expression);
+  if (branches) {
+    let unknown = false;
+    for (const branch of branches) {
+      const inferred = inferValueType(content, branch, properties, depth + 1);
+      inferred.types.forEach((type) => types.add(type));
+      unknown ||= inferred.unknown;
+    }
+    return { types, unknown };
+  }
+
+  // the outermost constructor decides the type, not values nested in it
+  const constructed = expression.match(
+    /^(?:(ArrayValueContainer|MapValueContainer)\b|DefinedValueContainer\s*(?:<[^>]*>)?\s*\(\s*ValueTypes\.([A-Z_]+))/
+  );
+  if (constructed?.[1]) types.add(constructed[1] === 'ArrayValueContainer' ? 'array' : 'map');
+  else if (constructed?.[2]) {
+    const valueType = valueTypeFromInternal(constructed[2]);
+    if (valueType) types.add(valueType);
+  }
+  if (types.size) return { types, unknown: false };
+
+  // `prop`, `prop.clone(this)`, `list.first()`, `lists[0]`, `result`
+  const reference = expression.match(
+    /^(\w+)(\s*(?:\[[^\]]*\]|\.\s*(?:first|firstOrNull|last|lastOrNull|getOrNull|get|random)\s*\([^)]*\)))?(?:\s*\.\s*clone\s*\([^)]*\))?(?:\s*\?:\s*(.*))?$/s
+  );
+  if (!reference) return { types, unknown: true };
+  const [, identifier, element, fallback] = reference;
+  if (fallback && !EMPTY_VALUE.test(fallback.trim()))
+    return { types, unknown: true };
+
+  const property = properties.find((p) => p.name === identifier);
+  if (property) {
+    if (
+      !property.type ||
+      NON_RETURN_TYPES.has(property.type) ||
+      property.plural !== Boolean(element)
+    )
+      return { types, unknown: true };
+    return { types: new Set([property.type]), unknown: false };
+  }
+  if (element) return { types, unknown: true };
+
+  const declaration = new RegExp(
+    `\\b(?:val|var)\\s+${escapeRegExp(identifier)}\\s*(?::\\s*[\\w<>*?, ]+?)?\\s*=\\s*`,
+    'g'
+  );
+  const declarations = matches(content, declaration);
+  if (!declarations.length) return { types, unknown: true };
+  let unknown = false;
+  for (const match of declarations) {
+    const inferred = inferValueType(
+      content,
+      readExpression(content, match.index! + match[0].length),
+      properties,
+      depth + 1
+    );
+    inferred.types.forEach((type) => types.add(type));
+    unknown ||= inferred.unknown;
+  }
+  return { types, unknown };
+};
+
+/** Variable passed to a constructor of a class from the sources: follow it there. */
+const getHelperWrites = (
+  content: string,
+  name: string,
+  classSources: Map<string, string>
+) => {
+  const writes: { content: string; values: string[] }[] = [];
+  for (const alias of getAliases(content, name)) {
+    for (const match of matches(content, /\b([A-Z]\w*)\s*\(/g)) {
+      const source = classSources.get(match[1]);
+      if (!source) continue;
+      const open = match.index! + match[0].length - 1;
+      const close = readBalancedBlock(content, open, '(', ')');
+      if (close < 0) continue;
+      const index = splitArguments(content.slice(open + 1, close)).indexOf(alias);
+      if (index < 0) continue;
+
+      const declaration = matches(source, CLASS_DECLARATION).find(
+        ([, className]) => className === match[1]
+      );
+      if (!declaration) continue;
+      const ctorOpen = declaration.index! + declaration[0].length - 1;
+      const ctorClose = readBalancedBlock(source, ctorOpen, '(', ')');
+      const parameter = splitArguments(source.slice(ctorOpen + 1, ctorClose))[index];
+      const parameterName = parameter?.match(/^(?:(?:private|protected|override)\s+)*(?:val|var)?\s*(\w+)\s*:/)?.[1];
+      if (!parameterName) continue;
+
+      const values = getWrittenValues(source, parameterName);
+      if (values.length) writes.push({ content: source, values });
+    }
+  }
+  return writes;
+};
+
+const getReturns = (
+  content: string,
+  args: ActionArgument[],
+  classSources: Map<string, string>
+): ActionReturn[] => {
+  const properties = getActionProperties(content);
+  const argumentIds = new Set(args.map((arg) => arg.id));
+
+  return properties.flatMap((property) => {
+    if (property.type !== ActionArgumentTypes.VARIABLE) return [];
+    if (!argumentIds.has(property.id)) return [];
+
+    const writes = [
+      { content, values: getWrittenValues(content, property.name) },
+      ...getHelperWrites(content, property.name, classSources),
+    ];
+    const values = writes.flatMap((write) =>
+      write.values
+        // only deleting the variable isn't returning anything
+        .filter((value) => value.trim() !== 'null')
+        .map((value) => ({ content: write.content, value }))
+    );
+    if (!values.length) return [];
+
+    const types = new Set<string>();
+    let unknown = false;
+    for (const { content: source, value } of values) {
+      const inferred = inferValueType(
+        source,
+        value,
+        source === content ? properties : []
+      );
+      inferred.types.forEach((type) => types.add(type));
+      unknown ||= inferred.unknown;
+    }
+
+    const type: ValueType =
+      !unknown && types.size === 1 ? ([...types][0] as ValueType) : 'any';
+    return [{ id: property.id, type, plural: property.plural }];
+  });
+};
+
 const getArguments = (
   action: string,
   enums: Enums,
@@ -1192,6 +1561,12 @@ const getArguments = (
     await fs.readFile(ENUMS_PATCHES_FILE, 'utf-8')
   );
   const enums = Object.assign({}, ...cachedEnums, patchedEnums);
+  const classSources = new Map<string, string>();
+  for (const file of enumFiles) {
+    const content = removeComments(file.content);
+    for (const [, className] of matches(content, CLASS_DECLARATION))
+      if (!classSources.has(className)) classSources.set(className, content);
+  }
   const actionPatches: Dictionary = JSON.parse(
     await fs.readFile(ACTIONS_PATCHES_FILE, 'utf-8')
   );
@@ -1238,6 +1613,14 @@ const getArguments = (
 
       const actionType = actionPatches[id]?.type || type;
       const menuReference = menuActionReferences[name];
+      const args = getArguments(
+        id,
+        enums,
+        {},
+        contents,
+        actionHelperDefaults
+      );
+      const returns = getReturns(contents, args, classSources);
 
       return {
         id,
@@ -1247,13 +1630,8 @@ const getArguments = (
         subcategory: icon?.subcategory || null,
         ...(menuActionPositions[name] || {}),
         type: actionType,
-        args: getArguments(
-          id,
-          enums,
-          {},
-          contents,
-          actionHelperDefaults
-        ),
+        args,
+        ...(returns.length ? { returns } : {}),
         ...(!TOP_LEVEL_ACTION_CATEGORIES.has(category) &&
         menuReference === undefined
           ? { deprecated: true }

@@ -672,7 +672,7 @@
     "id": "player_fail_move",
     "category": "player",
     "cancellable": false,
-    "slot": 18,
+    "slot": 19,
     "page": 1
   },
   {
@@ -763,17 +763,24 @@
     "page": 1
   },
   {
-    "id": "player_dismount",
+    "id": "player_lunge",
     "category": "player",
     "cancellable": true,
     "slot": 16,
     "page": 1
   },
   {
-    "id": "player_horse_jump",
+    "id": "player_dismount",
     "category": "player",
     "cancellable": true,
     "slot": 17,
+    "page": 1
+  },
+  {
+    "id": "player_horse_jump",
+    "category": "player",
+    "cancellable": true,
+    "slot": 18,
     "page": 1
   },
   {
@@ -1263,17 +1270,24 @@
     "page": 1
   },
   {
-    "id": "entity_bell_ring",
+    "id": "entity_lunge",
     "category": "entity",
     "cancellable": true,
     "slot": 42,
     "page": 1
   },
   {
-    "id": "block_form_by_entity",
+    "id": "entity_bell_ring",
     "category": "entity",
     "cancellable": true,
     "slot": 43,
+    "page": 1
+  },
+  {
+    "id": "block_form_by_entity",
+    "category": "entity",
+    "cancellable": true,
+    "slot": 44,
     "page": 1,
     "worksWith": [
       "snowman",
@@ -1284,7 +1298,7 @@
     "id": "entity_block_break_progress_update",
     "category": "entity",
     "cancellable": false,
-    "slot": 44,
+    "slot": 45,
     "page": 1,
     "worksWith": [
       "zombie"
@@ -1294,28 +1308,28 @@
     "id": "entity_explode",
     "category": "entity",
     "cancellable": true,
-    "slot": 45,
+    "slot": 46,
     "page": 1
   },
   {
     "id": "entity_explosion",
     "category": "entity",
     "cancellable": true,
-    "slot": 46,
+    "slot": 47,
     "page": 1
   },
   {
     "id": "entity_unleash_event",
     "category": "entity",
     "cancellable": true,
-    "slot": 47,
+    "slot": 48,
     "page": 1
   },
   {
     "id": "hopper_pickup_item",
     "category": "entity",
     "cancellable": true,
-    "slot": 48,
+    "slot": 49,
     "page": 1,
     "additionalInfo": [
       "item_is_victim_entity"
@@ -1325,21 +1339,21 @@
     "id": "entity_target",
     "category": "entity",
     "cancellable": true,
-    "slot": 49,
+    "slot": 50,
     "page": 1
   },
   {
     "id": "entity_change_block",
     "category": "entity",
     "cancellable": true,
-    "slot": 50,
+    "slot": 51,
     "page": 1
   },
   {
     "id": "entity_enters_reactable_block",
     "category": "entity",
     "cancellable": true,
-    "slot": 51,
+    "slot": 52,
     "page": 1
   },
   {

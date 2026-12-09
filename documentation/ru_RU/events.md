@@ -50,6 +50,7 @@
 | ![entity_kill_entity](../../icons/events/entity_kill_entity.png) | entity_kill_entity | Моб убил моба | Выполняет код, когда моб убил другого моба. | entity | true |  |  |  |
 | ![entity_knockback](../../icons/events/entity_knockback.png) | entity_knockback | Сущность отталкивается | Выполняет код, когда сущность отталкивается. | entity | true |  |  |  |
 | ![entity_load_crossbow](../../icons/events/entity_load_crossbow.png) | entity_load_crossbow | Сущность заряжает арбалет | Выполняет код, когда сущность заряжает арбалет. | entity | true |  |  |  |
+| ![entity_lunge](../../icons/events/entity_lunge.png) | entity_lunge | Сущность использует рывок | Выполняет код, когда сущность использует копьё с зачарованием рывка. | entity | true |  |  |  |
 | ![entity_pickup_item](../../icons/events/entity_pickup_item.png) | entity_pickup_item | Существо поднимает предмет | Выполняет код, когда существо поднимает предмет. | entity | true |  |  |  |
 | ![entity_removed_from_world](../../icons/events/entity_removed_from_world.png) | entity_removed_from_world | Удаление сущности | Выполняет код, когда из мира удаляется сущность. | entity | false |  |  |  |
 | ![entity_resurrect](../../icons/events/entity_resurrect.png) | entity_resurrect | Сущность возрождается от тотема | Выполняет код, когда сущность возрождается от Тотема бессмертия. | entity | true |  | По умолчанию, это событие отменено, если сущность не держит в руке Тотем бессмертия. |  |
@@ -141,6 +142,7 @@
 | ![player_left_click](../../icons/events/player_left_click.png) | player_left_click | Игрок кликает левой кнопкой | Выполняет код, когда игрок кликает левой кнопкой мыши. | player | true |  |  |  |
 | ![player_load_crossbow](../../icons/events/player_load_crossbow.png) | player_load_crossbow | Игрок заряжает арбалет | Выполняет код, когда игрок заряжает арбалет. | player | true | Арбалетом |  |  |
 | ![player_location_change](../../icons/events/player_location_change.png) | player_location_change | Игрок меняет местоположение | Выполняет код, когда игрок меняет свое местоположение (в том числе, оставаясь на том же блоке). | player | true |  |  |  |
+| ![player_lunge](../../icons/events/player_lunge.png) | player_lunge | Игрок использует 'Рывок' | Выполняет код, когда игрок использует копьё с зачарованием 'Рывок'. | player | true |  |  |  |
 | ![player_move](../../icons/events/player_move.png) | player_move | Игрок передвигается | Выполняет код, когда игрок передвигается с блока на блок. | player | true |  |  |  |
 | ![player_open_advancements_tab](../../icons/events/player_open_advancements_tab.png) | player_open_advancements_tab | Игрок сменил вкладку в меню достижений | Выполняет код, когда игрок переключается на другую вкладку в меню достижений или открывает меню достижений. | player | false |  | Меню может быть закрыто действием "Закрыть инвентарь" |  |
 | ![player_open_inventory](../../icons/events/player_open_inventory.png) | player_open_inventory | Игрок открыл инвентарь | Выполняет код, когда игроку открывается инвентарное меню. | player | true |  |  |  |

@@ -310,6 +310,7 @@ export const LOCAL_CONFIG_PATH = path.resolve(
 type LocalConfig = {
   sourceProjectPath: string;
   serverCoreProjectPath: string;
+  localizationProjectPath: string;
   gitlabRepositoryUrl: string;
 };
 
@@ -328,6 +329,8 @@ const readLocalConfig = (): Partial<LocalConfig> => {
       typeof config.sourceProjectPath !== 'string') ||
     (config.serverCoreProjectPath !== undefined &&
       typeof config.serverCoreProjectPath !== 'string') ||
+    (config.localizationProjectPath !== undefined &&
+      typeof config.localizationProjectPath !== 'string') ||
     (config.gitlabRepositoryUrl !== undefined &&
       typeof config.gitlabRepositoryUrl !== 'string')
   )
@@ -354,6 +357,24 @@ if (
 ) {
   throw new Error(
     `Local source folder exists, but expected Kotlin sources were not found under ${LOCAL_SOURCE_ROOT}`
+  );
+}
+
+export const LOCAL_LOCALIZATION_PROJECT_DIR =
+  LOCAL_CONFIG.localizationProjectPath
+    ? path.resolve(LOCAL_CONFIG.localizationProjectPath)
+    : undefined;
+export const LOCAL_LOCALIZATION_ROOT = LOCAL_LOCALIZATION_PROJECT_DIR
+  ? path.resolve(LOCAL_LOCALIZATION_PROJECT_DIR, 'creative_plus')
+  : undefined;
+
+if (
+  LOCAL_LOCALIZATION_PROJECT_DIR &&
+  fs.existsSync(LOCAL_LOCALIZATION_PROJECT_DIR) &&
+  !fs.existsSync(LOCAL_LOCALIZATION_ROOT!)
+) {
+  throw new Error(
+    `Local localization folder exists, but creative_plus was not found under ${LOCAL_LOCALIZATION_PROJECT_DIR}`
   );
 }
 

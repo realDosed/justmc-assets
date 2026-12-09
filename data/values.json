@@ -1255,7 +1255,8 @@
     "page": 1,
     "worksWith": [
       "player_shoot_bow_event",
-      "player_horse_jump_event"
+      "player_horse_jump_event",
+      "lunge_event"
     ]
   },
   {

@@ -1,5 +1,6 @@
 import ActionArgument from './ActionArgument';
 import WithMetadata from './WithMetadata';
+import { ValueType } from './ValueType';
 import {
   ActionCategories,
   ActionCategory,
@@ -74,11 +75,38 @@ type BaseAction = WithMetadata & {
   page?: number;
 };
 
+/**
+ * Variable argument the action writes a value to, i.e. a value it returns
+ */
+export type ActionReturn = {
+  /**
+   * Id of the variable argument
+   */
+  id: string;
+
+  /**
+   * Type of the value written to the variable, `any` if it varies or can't be
+   * determined
+   */
+  type: ValueType;
+
+  /**
+   * Whether the argument takes several variables (each one is written to)
+   */
+  plural: boolean;
+};
+
 type ActionWithArguments = BaseAction & {
   /**
    * Array of arguments that can be supplied to the action
    */
   args: ActionArgument[];
+
+  /**
+   * Variable arguments the action writes values to, in declaration order.
+   * Missing when the action doesn't return anything
+   */
+  returns?: ActionReturn[];
 };
 
 type BasicAction = ActionWithArguments & {

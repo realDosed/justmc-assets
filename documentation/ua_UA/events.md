@@ -50,6 +50,7 @@
 | ![entity_kill_entity](../../icons/events/entity_kill_entity.png) | entity_kill_entity | Моб вбив моба | Виконує код, коли моб вбив іншого моба. | entity | true |  |  |  |
 | ![entity_knockback](../../icons/events/entity_knockback.png) | entity_knockback | Істота відштовхується | Виконує код, коли істота відштовхується. | entity | true |  |  |  |
 | ![entity_load_crossbow](../../icons/events/entity_load_crossbow.png) | entity_load_crossbow | Сутність заряджає арбалет | Виконує код, коли сутність заряджає арбалет. | entity | true |  |  |  |
+| ![entity_lunge](../../icons/events/entity_lunge.png) | entity_lunge | Істота використовує випад | Виконує код, коли Iстота використовує спис із зачаруванням випад. | entity | true |  |  |  |
 | ![entity_pickup_item](../../icons/events/entity_pickup_item.png) | entity_pickup_item | Істота підіймає предмет | Виконує код, коли істота підіймає предмет. | entity | true |  |  |  |
 | ![entity_removed_from_world](../../icons/events/entity_removed_from_world.png) | entity_removed_from_world | Видалення істоти | Виконує код, коли зі світу видаляється істота. | entity | false |  |  |  |
 | ![entity_resurrect](../../icons/events/entity_resurrect.png) | entity_resurrect | Істота воскресає від тотему | Виконує код, коли істота воскресає від Тотему безсмертя. | entity | true |  | За замовчуванням ця подія скасована, якщо істота не тримає в руці Тотем безсмертя. |  |
@@ -141,6 +142,7 @@
 | ![player_left_click](../../icons/events/player_left_click.png) | player_left_click | Гравець клацає лівою кнопкою | Виконує код, коли гравець клацає лівою кнопкою миші. | player | true |  |  |  |
 | ![player_load_crossbow](../../icons/events/player_load_crossbow.png) | player_load_crossbow | Гравець заряджає арбалет | Виконує код, коли гравець заряджає арбалет. | player | true | Арбалетом |  |  |
 | ![player_location_change](../../icons/events/player_location_change.png) | player_location_change | Гравець змінює місцеположення | Виконує код, коли гравець змінює своє місцеположення (у тому числі залишаючись на тому ж блоці). | player | true |  |  |  |
+| ![player_lunge](../../icons/events/player_lunge.png) | player_lunge | Гравець використовує 'Випад' | Виконує код, коли гравець використовує спис із зачаруванням 'Випад'. | player | true |  |  |  |
 | ![player_move](../../icons/events/player_move.png) | player_move | Гравець пересувається | Виконує код, коли гравець пересувається. | player | true |  |  |  |
 | ![player_open_advancements_tab](../../icons/events/player_open_advancements_tab.png) | player_open_advancements_tab | Гравець змінив вкладку в меню досягнень | Виконує код, коли гравець переключається на іншу вкладку в меню досягнень або відкриває меню досягнень. | player | false |  | Меню може бути закрито дією "Закрити інвентар" |  |
 | ![player_open_inventory](../../icons/events/player_open_inventory.png) | player_open_inventory | Гравець відкрив інвентар | Виконує код, коли гравцю відкривається інвентарне меню. | player | true |  |  |  |

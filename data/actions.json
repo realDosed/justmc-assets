@@ -259,6 +259,13 @@
         }
       }
     ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
+    ],
     "additionalInfo": [
       "exception"
     ]
@@ -358,6 +365,13 @@
           "MILLISECONDS"
         ],
         "defaultValue": "NANOSECONDS"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -4079,6 +4093,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -4105,6 +4126,13 @@
           "name": "default",
           "scope": "LOCAL"
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ]
   },
@@ -4151,6 +4179,13 @@
           "SADDLE"
         ],
         "defaultValue": "HAND"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -4228,6 +4263,13 @@
           "NBT_STRING"
         ],
         "defaultValue": "ANY_VALUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -5457,6 +5499,13 @@
           "DEFAULT_VALUE"
         ],
         "defaultValue": "VALUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -8617,6 +8666,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -8661,6 +8717,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ]
   },
@@ -9329,6 +9392,13 @@
         "defaultValue": null
       }
     ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
+    ],
     "worksWith": [
       "tile_state_block"
     ]
@@ -9375,6 +9445,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -9473,6 +9550,13 @@
           "NBT_STRING"
         ],
         "defaultValue": "ANY_VALUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -26355,6 +26439,13 @@
         ],
         "defaultValue": "ANY_VALUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -27430,6 +27521,13 @@
           "DEFAULT_VALUE"
         ],
         "defaultValue": "VALUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -30821,6 +30919,13 @@
         ],
         "defaultValue": "CARDINAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -30875,6 +30980,18 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "index_variable",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "value_variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -30932,6 +31049,18 @@
         "valueType": "any",
         "defaultValue": {}
       }
+    ],
+    "returns": [
+      {
+        "id": "key_variable",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "value_variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -30982,6 +31111,13 @@
         ],
         "numberType": "int",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -31096,6 +31232,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -31158,6 +31301,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -31250,6 +31400,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -31315,6 +31472,13 @@
         ],
         "numberType": "double",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -31403,6 +31567,13 @@
           "OUTWARDS"
         ],
         "defaultValue": "NO_CHANGES"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -32231,6 +32402,13 @@
         ],
         "defaultValue": "NEVER"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -32310,6 +32488,13 @@
         "defaultValue": []
       }
     ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
+    ],
     "deprecated": true
   },
   {
@@ -32375,6 +32560,13 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -32496,6 +32688,13 @@
         "min": 1,
         "max": 20000
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -32560,6 +32759,13 @@
           35
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -32627,6 +32833,13 @@
         "elementType": "any",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variables",
+        "type": "any",
+        "plural": true
+      }
     ]
   },
   {
@@ -32679,6 +32892,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -32745,6 +32965,13 @@
         ],
         "defaultValue": "FIRST"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -32785,6 +33012,13 @@
         "elementType": "any",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -32824,6 +33058,13 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -32889,6 +33130,13 @@
           25
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -32984,6 +33232,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": true
+      }
     ]
   },
   {
@@ -33049,6 +33304,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -33089,6 +33351,13 @@
         "elementType": "any",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -33128,6 +33397,13 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -33194,6 +33470,13 @@
           "ALL"
         ],
         "defaultValue": "FIRST"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -33263,6 +33546,18 @@
         "numberType": "int",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "removed_value",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -33302,6 +33597,13 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -33368,6 +33670,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -33420,6 +33729,13 @@
           "DESCENDING"
         ],
         "defaultValue": "ASCENDING"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -33491,6 +33807,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -33589,6 +33912,13 @@
         "defaultValue": []
       }
     ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
+      }
+    ],
     "additionalInfo": [
       "deletes_whole_cell_if_empty",
       "status_codes"
@@ -33650,6 +33980,18 @@
           "storage": null,
           "storagePath": null
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
+      },
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -33765,6 +34107,18 @@
         "defaultValue": "FALSE"
       }
     ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
+      },
+      {
+        "id": "variables",
+        "type": "any",
+        "plural": true
+      }
+    ],
     "additionalInfo": [
       "remembers_loaded",
       "status_codes"
@@ -33839,6 +34193,13 @@
           "FALSE"
         ],
         "defaultValue": "FALSE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -33952,6 +34313,13 @@
           "REPLACE"
         ],
         "defaultValue": "APPEND"
+      }
+    ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -34069,6 +34437,13 @@
         "defaultValue": "APPEND"
       }
     ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
+      }
+    ],
     "additionalInfo": [
       "must_be_loaded",
       "saves_loaded_if_empty",
@@ -34099,6 +34474,13 @@
           "name": "default",
           "scope": "LOCAL"
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "status",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -34184,6 +34566,13 @@
         ],
         "defaultValue": "SPACES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -34238,6 +34627,13 @@
         ],
         "defaultValue": "PLAIN"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -34276,6 +34672,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -34395,6 +34798,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -34433,6 +34843,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -34484,6 +34901,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -34594,6 +35018,13 @@
         ]
       }
     ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
+    ],
     "additionalInfo": [
       "default_fallback_if_empty"
     ]
@@ -34635,6 +35066,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -34673,6 +35111,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ]
   },
@@ -34713,6 +35158,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -34751,6 +35203,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -34828,6 +35287,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -34881,6 +35347,13 @@
           "JSON"
         ],
         "defaultValue": "PLAIN"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -35026,6 +35499,13 @@
         ],
         "defaultValue": "COPY_TO_CLIPBOARD"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -35135,6 +35615,13 @@
         ],
         "defaultValue": "NOT_SET"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -35185,6 +35672,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -35249,6 +35743,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -35299,6 +35800,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -35351,6 +35859,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -35401,6 +35916,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -35453,6 +35975,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -35503,6 +36032,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -35583,6 +36119,13 @@
           "BOTH"
         ],
         "defaultValue": "NORMAL"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -35700,6 +36243,13 @@
         ],
         "defaultValue": "REGULAR"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -35761,6 +36311,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -35869,6 +36426,13 @@
         ],
         "defaultValue": "SET"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -35922,6 +36486,13 @@
         ],
         "defaultValue": "HARDNESS"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -35974,6 +36545,13 @@
           "ITEM"
         ],
         "defaultValue": "ITEM"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -36029,6 +36607,13 @@
         "min": 0,
         "max": 100
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -36067,6 +36652,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -36107,6 +36699,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -36145,6 +36744,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -36201,6 +36807,13 @@
           "MOB_FACTORY"
         ],
         "defaultValue": "MIN_RANGE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -36325,6 +36938,13 @@
         ],
         "defaultValue": "ALL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -36364,6 +36984,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
+      }
     ]
   },
   {
@@ -36402,6 +37029,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -36460,6 +37094,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -36499,6 +37140,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -36535,6 +37183,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -36600,6 +37255,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -36639,6 +37301,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -36677,6 +37346,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -36733,6 +37409,13 @@
         ],
         "defaultValue": "DAMAGE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -36771,6 +37454,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -36840,6 +37530,13 @@
         ],
         "defaultValue": "NORMAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -36893,6 +37590,13 @@
         ],
         "defaultValue": "NORMAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -36945,6 +37649,13 @@
         ],
         "defaultValue": "NUTRITION"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -36983,6 +37694,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -37038,6 +37756,13 @@
         "min": 0,
         "max": 27
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -37091,6 +37816,13 @@
         ],
         "defaultValue": "ID"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -37129,6 +37861,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -37169,6 +37908,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -37208,6 +37954,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -37246,6 +37999,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -37299,6 +38059,13 @@
         ],
         "defaultValue": "CUSTOM_DATA"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -37337,6 +38104,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -37377,6 +38151,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -37415,6 +38196,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -37469,6 +38257,13 @@
         ],
         "defaultValue": "ITEM"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -37508,6 +38303,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -37544,6 +38346,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -37598,6 +38407,13 @@
         ],
         "defaultValue": "DURATION"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -37637,6 +38453,13 @@
         ],
         "defaultValue": "minecraft:air"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -37675,6 +38498,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -37728,6 +38558,13 @@
         ],
         "defaultValue": "ITEM_DAMAGE_PER_ATTACK"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -37779,6 +38616,13 @@
           "VALUE"
         ],
         "defaultValue": "NAME_OR_UUID"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -37832,6 +38676,13 @@
           "VALUE"
         ],
         "defaultValue": "NAME"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -37925,6 +38776,13 @@
         ],
         "defaultValue": "SET"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -37979,6 +38837,13 @@
         ],
         "defaultValue": "FLOATS"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -38017,6 +38882,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -38120,6 +38992,13 @@
         ],
         "defaultValue": "GENERIC_MAX_HEALTH"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38156,6 +39035,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -38237,6 +39123,13 @@
           ""
         ]
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38275,6 +39168,13 @@
           23
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -38341,6 +39241,13 @@
         ],
         "defaultValue": "NORMAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38394,6 +39301,13 @@
         "defaultValue": 0,
         "min": 0,
         "max": 27
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -38471,6 +39385,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38519,6 +39440,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -38583,6 +39511,13 @@
           25
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -38663,6 +39598,13 @@
         ],
         "defaultValue": "MERGE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38741,6 +39683,13 @@
         "defaultValue": [
           ""
         ]
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -38832,6 +39781,13 @@
         ],
         "defaultValue": "ADD"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38902,6 +39858,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -38953,6 +39916,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -39082,6 +40052,13 @@
         "defaultValue": 1,
         "min": 0,
         "max": 2
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -39233,6 +40210,13 @@
         ],
         "defaultValue": "ADD_NUMBER"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39288,6 +40272,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39338,6 +40329,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -39408,6 +40406,13 @@
           25
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -39499,6 +40504,13 @@
         ],
         "defaultValue": "ADD"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39548,6 +40560,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -39649,6 +40668,13 @@
           ""
         ]
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39725,6 +40751,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39793,6 +40826,13 @@
         ],
         "defaultValue": "DAMAGE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39859,6 +40899,13 @@
           "BOTH"
         ],
         "defaultValue": "NORMAL"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -39940,6 +40987,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -39991,6 +41045,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -40048,6 +41109,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40099,6 +41167,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -40178,6 +41253,13 @@
           27
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -40261,6 +41343,13 @@
         ],
         "defaultValue": "MERGE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40311,6 +41400,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -40365,6 +41461,13 @@
         "defaultValue": 0,
         "min": 0,
         "max": 99
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -40424,6 +41527,13 @@
         "min": 0,
         "max": 1
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40475,6 +41585,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40525,6 +41642,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -40623,6 +41747,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40699,6 +41830,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40753,6 +41891,13 @@
           "EPIC"
         ],
         "defaultValue": "NONE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -40822,6 +41967,13 @@
         ],
         "defaultValue": "NONE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -40872,6 +42024,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -40924,6 +42083,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -41005,6 +42171,13 @@
         "min": 0,
         "max": 1
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -41055,6 +42228,13 @@
           24
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -41207,6 +42387,13 @@
         ],
         "defaultValue": "ON"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -41272,6 +42459,13 @@
         "numberType": "float",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -41322,6 +42516,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -41401,6 +42602,13 @@
         "defaultValue": [
           ""
         ]
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -41487,6 +42695,13 @@
         ],
         "defaultValue": "BLOCK_CENTER"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -41551,6 +42766,13 @@
           35
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -41647,6 +42869,13 @@
         ],
         "defaultValue": "XYZ"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -41709,6 +42938,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -41818,6 +43054,13 @@
         ],
         "defaultValue": "NEAREST"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -41923,6 +43166,33 @@
           "scope": "LOCAL"
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "x",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "y",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "z",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "yaw",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "pitch",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -41984,6 +43254,13 @@
         ],
         "defaultValue": "X"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -42028,6 +43305,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -42108,6 +43392,13 @@
         ],
         "defaultValue": "NORTH"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42187,6 +43478,13 @@
         ],
         "defaultValue": "THREE_D"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -42262,6 +43560,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -42355,6 +43660,13 @@
         "numberType": "float",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42429,6 +43741,13 @@
         ],
         "defaultValue": "X"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42489,6 +43808,13 @@
           "y": 0,
           "z": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -42600,6 +43926,13 @@
         "numberType": "float",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42674,6 +44007,13 @@
         ],
         "defaultValue": "X"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42745,6 +44085,13 @@
           "SIDEWAYS"
         ],
         "defaultValue": "FORWARD"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -42819,6 +44166,13 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
       }
     ]
   },
@@ -42896,6 +44250,13 @@
         "numberType": "double",
         "defaultValue": 1
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "location",
+        "plural": false
+      }
     ]
   },
   {
@@ -42948,6 +44309,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -43017,6 +44385,13 @@
         "valueType": "any",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -43041,6 +44416,13 @@
           "name": "default",
           "scope": "LOCAL"
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "map",
+        "type": "map",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -43095,6 +44477,13 @@
         ],
         "elementType": "any",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -43181,6 +44570,13 @@
           53
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -43278,6 +44674,18 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable_key",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "variable_value",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -43343,6 +44751,13 @@
         "defaultValue": null
       }
     ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
+    ],
     "deprecated": true
   },
   {
@@ -43383,6 +44798,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -43463,6 +44885,13 @@
         ],
         "defaultValue": "FIRST"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -43519,6 +44948,18 @@
         "valueType": "any",
         "defaultValue": {}
       }
+    ],
+    "returns": [
+      {
+        "id": "variable_key",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "variable_value",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -43559,6 +45000,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -43625,6 +45073,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -43688,6 +45143,13 @@
           25
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ],
     "deprecated": true
@@ -43784,6 +45246,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": true
+      }
     ]
   },
   {
@@ -43824,6 +45293,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -43905,6 +45381,18 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "replaced_value",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -43945,6 +45433,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ]
   },
@@ -44048,6 +45543,18 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "removed_value",
+        "type": "any",
+        "plural": false
+      },
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -44088,6 +45595,13 @@
         "keyType": "any",
         "valueType": "any",
         "defaultValue": {}
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
       }
     ]
   },
@@ -44186,6 +45700,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -44253,6 +45774,13 @@
         ],
         "defaultValue": "KEYS"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "map",
+        "plural": false
+      }
     ]
   },
   {
@@ -44308,6 +45836,13 @@
         ],
         "defaultValue": "BREAK"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
+      }
     ]
   },
   {
@@ -44361,6 +45896,13 @@
         ],
         "defaultValue": "RGB"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -44400,6 +45942,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -44438,6 +45987,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -44491,6 +46047,13 @@
         ],
         "defaultValue": "ID"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -44533,6 +46096,13 @@
           "duration": 0,
           "amplifier": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -44577,6 +46147,13 @@
           "amplifier": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -44619,6 +46196,13 @@
           "duration": 0,
           "amplifier": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -44663,6 +46247,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -44705,6 +46296,13 @@
           "volume": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -44749,6 +46347,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -44791,6 +46396,13 @@
           "volume": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -44837,6 +46449,13 @@
           "volume": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -44889,6 +46508,13 @@
           "MAP"
         ],
         "defaultValue": "TEXT"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -44948,6 +46574,13 @@
         "min": 0,
         "max": 2147483647
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "potion",
+        "plural": false
+      }
     ]
   },
   {
@@ -45006,6 +46639,13 @@
         "min": 0,
         "max": 2147483647
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "potion",
+        "plural": false
+      }
     ]
   },
   {
@@ -45060,6 +46700,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "potion",
+        "plural": false
       }
     ]
   },
@@ -45118,6 +46765,13 @@
         "defaultValue": 0,
         "min": 0.5,
         "max": 2
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
       }
     ]
   },
@@ -45183,6 +46837,13 @@
           "UI"
         ],
         "defaultValue": "MASTER"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
       }
     ]
   },
@@ -45251,6 +46912,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
+      }
     ]
   },
   {
@@ -45305,6 +46973,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -45367,6 +47042,13 @@
         "defaultValue": 1,
         "min": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "sound",
+        "plural": false
+      }
     ]
   },
   {
@@ -45417,6 +47099,13 @@
           24
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -45490,6 +47179,13 @@
         "min": 0,
         "max": 100
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -45561,6 +47257,13 @@
         "defaultValue": 50,
         "min": 0,
         "max": 100
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -45634,6 +47337,13 @@
         "min": 0,
         "max": 255
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -45673,6 +47383,13 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -45740,6 +47457,13 @@
         "numberType": "double",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -45792,6 +47516,13 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -45873,6 +47604,13 @@
         ],
         "defaultValue": "ARITHMETIC"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -45946,6 +47684,13 @@
         ],
         "defaultValue": "OR"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46012,6 +47757,13 @@
         "numberType": "double",
         "defaultValue": 1.7976931348623157e+308
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46065,6 +47817,13 @@
         "defaultValue": 10,
         "min": 2,
         "max": 36
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -46134,6 +47893,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46202,6 +47968,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46241,6 +48014,13 @@
         ],
         "numberType": "double",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -46323,6 +48103,13 @@
         ],
         "defaultValue": "DEFAULT"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46402,6 +48189,13 @@
         "numberType": "double",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46441,6 +48235,13 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -46512,6 +48313,13 @@
         ],
         "defaultValue": "NORMAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46551,6 +48359,13 @@
         ],
         "numberType": "double",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -46654,6 +48469,13 @@
         ],
         "defaultValue": "NONE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46706,6 +48528,13 @@
         ],
         "numberType": "double",
         "defaultValue": 10
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -46799,6 +48628,13 @@
         "numberType": "double",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46884,6 +48720,13 @@
         "numberType": "double",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -46949,6 +48792,13 @@
         ],
         "numberType": "double",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47016,6 +48866,13 @@
         "numberType": "double",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47082,6 +48939,13 @@
         "numberType": "double",
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47147,6 +49011,13 @@
         ],
         "numberType": "double",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47286,6 +49157,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47338,6 +49216,13 @@
         ],
         "numberType": "double",
         "defaultValue": 2
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47405,6 +49290,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47471,6 +49363,13 @@
         ],
         "defaultValue": "REMAINDER"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47523,6 +49422,13 @@
         ],
         "numberType": "double",
         "defaultValue": 2
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47592,6 +49498,13 @@
           "CEIL"
         ],
         "defaultValue": "ROUND"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47731,6 +49644,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47799,6 +49719,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -47864,6 +49791,13 @@
         ],
         "numberType": "double",
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -47932,6 +49866,13 @@
           "RADIANS"
         ],
         "defaultValue": "DEGREES"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -48047,6 +49988,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -48113,6 +50061,13 @@
         "numberType": "double",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -48151,6 +50106,13 @@
           23
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -48204,6 +50166,13 @@
         ],
         "defaultValue": "COLOR"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -48242,6 +50211,13 @@
           23
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -48282,6 +50258,13 @@
         ],
         "defaultValue": null
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -48320,6 +50303,13 @@
           23
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -48373,6 +50363,13 @@
         ],
         "defaultValue": "VERTICAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -48411,6 +50408,13 @@
           23
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -48465,6 +50469,13 @@
         "defaultValue": 0,
         "min": 0,
         "max": 1000
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
       }
     ]
   },
@@ -48530,6 +50541,13 @@
         ],
         "defaultValue": "COLOR"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
+      }
     ]
   },
   {
@@ -48580,6 +50598,13 @@
           24
         ],
         "defaultValue": "minecraft:air"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
       }
     ]
   },
@@ -48636,6 +50661,13 @@
           "z": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
+      }
     ]
   },
   {
@@ -48687,6 +50719,13 @@
         ],
         "numberType": "double",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
       }
     ]
   },
@@ -48753,6 +50792,13 @@
         "numberType": "double",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
+      }
     ]
   },
   {
@@ -48804,6 +50850,13 @@
         ],
         "defaultValue": ""
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "particle",
+        "plural": false
+      }
     ]
   },
   {
@@ -48842,6 +50895,13 @@
           23
         ],
         "defaultValue": null
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -48944,6 +51004,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -49023,6 +51090,13 @@
           53
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variables",
+        "type": "any",
+        "plural": true
       }
     ]
   },
@@ -49181,6 +51255,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -49310,6 +51391,13 @@
         ],
         "defaultValue": "UTF_16"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -49348,6 +51436,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -49402,6 +51497,13 @@
         "defaultValue": 1,
         "min": 1
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -49440,6 +51542,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -49522,6 +51631,13 @@
         ],
         "defaultValue": "BASE64_ENCODE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -49576,6 +51692,13 @@
         "defaultValue": 10,
         "min": 2,
         "max": 36
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -49680,6 +51803,13 @@
         ],
         "defaultValue": "DD_MM_YYYY_HH_MM_S"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -49731,6 +51861,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -49809,6 +51946,13 @@
         ],
         "defaultValue": "FIRST"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -49847,6 +51991,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -50028,6 +52179,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -50092,6 +52250,13 @@
         ],
         "defaultValue": "SIMILARITY"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -50130,6 +52295,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ],
     "additionalInfo": [
@@ -50186,6 +52358,13 @@
           "SHA256"
         ],
         "defaultValue": "MD5"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -50290,6 +52469,13 @@
         ],
         "defaultValue": "..."
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -50328,6 +52514,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
       }
     ]
   },
@@ -50496,6 +52689,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -50587,6 +52787,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -50638,6 +52845,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -50728,6 +52942,13 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -50778,6 +52999,13 @@
           24
         ],
         "defaultValue": " "
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -50832,6 +53060,13 @@
         "defaultValue": 32,
         "min": 1
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -50885,6 +53120,13 @@
           "INDENT"
         ],
         "defaultValue": "ALL"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -50966,6 +53208,13 @@
         ],
         "defaultValue": "SPACES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -51021,6 +53270,13 @@
         ],
         "defaultValue": "UPPER"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -51073,6 +53329,13 @@
           "ASCII"
         ],
         "defaultValue": "UTF_16"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -51128,6 +53391,13 @@
         ],
         "defaultValue": "CHARS"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -51167,6 +53437,13 @@
         ],
         "numberType": "int",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -51219,6 +53496,13 @@
           "FALSE"
         ],
         "defaultValue": "FALSE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -51285,6 +53569,13 @@
         "numberType": "int",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -51350,6 +53641,13 @@
         ],
         "defaultValue": []
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -51405,6 +53703,13 @@
           "FALSE"
         ],
         "defaultValue": "FALSE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -51465,6 +53770,13 @@
           "z": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -51524,6 +53836,13 @@
           "z": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -51582,6 +53901,13 @@
           "y": 0,
           "z": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -51655,6 +53981,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -51714,6 +54047,13 @@
           "z": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -51753,6 +54093,13 @@
           "FALSE"
         ],
         "defaultValue": "TRUE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -51827,6 +54174,23 @@
           "scope": "LOCAL"
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "x",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "y",
+        "type": "number",
+        "plural": false
+      },
+      {
+        "id": "z",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -51890,6 +54254,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -51947,6 +54318,13 @@
         ],
         "defaultValue": "X"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -51985,6 +54363,13 @@
           23
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52041,6 +54426,13 @@
           "LENGTH_SQUARED"
         ],
         "defaultValue": "LENGTH"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -52101,6 +54493,13 @@
           "z": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -52156,6 +54555,13 @@
         ],
         "numberType": "float",
         "defaultValue": 0
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52228,6 +54634,13 @@
         ],
         "numberType": "double",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52311,6 +54724,13 @@
           "RADIANS"
         ],
         "defaultValue": "DEGREES"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52397,6 +54817,13 @@
         ],
         "defaultValue": "DEGREES"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -52467,6 +54894,13 @@
         ],
         "defaultValue": "X"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -52522,6 +54956,13 @@
         ],
         "numberType": "float",
         "defaultValue": 1
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52587,6 +55028,13 @@
           35
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
       }
     ]
   },
@@ -52654,6 +55102,13 @@
         "numberType": "float",
         "defaultValue": 0
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "vector",
+        "plural": false
+      }
     ]
   },
   {
@@ -52696,6 +55151,13 @@
           "y": 0,
           "z": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -52755,6 +55217,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -52811,6 +55280,13 @@
           24
         ],
         "defaultValue": ""
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -52873,6 +55349,13 @@
         ],
         "defaultValue": "GROWTH_STAGE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -52933,6 +55416,13 @@
         ],
         "defaultValue": "ID"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -52978,6 +55468,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -53022,6 +55519,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ]
   },
@@ -53081,6 +55585,13 @@
         ],
         "defaultValue": "TRUE"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
+      }
     ]
   },
   {
@@ -53125,6 +55636,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
       }
     ]
   },
@@ -53171,6 +55689,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -53210,6 +55735,13 @@
           "FALSE"
         ],
         "defaultValue": "FALSE"
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "array",
+        "plural": false
       }
     ]
   },
@@ -53271,6 +55803,13 @@
         ],
         "defaultValue": "BACK"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -53316,6 +55855,13 @@
           "pitch": 0
         }
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
+      }
     ]
   },
   {
@@ -53360,6 +55906,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -53420,6 +55973,13 @@
         ],
         "defaultValue": "TOTAL"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
+      }
     ]
   },
   {
@@ -53479,6 +56039,13 @@
         ],
         "defaultValue": "NAME"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -53523,6 +56090,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ]
   },
@@ -53599,6 +56173,13 @@
         ],
         "defaultValue": "FIRST"
       }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "any",
+        "plural": false
+      }
     ]
   },
   {
@@ -53643,6 +56224,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "item",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -53691,6 +56279,13 @@
           "yaw": 0,
           "pitch": 0
         }
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable",
+        "type": "number",
+        "plural": false
       }
     ],
     "worksWith": [
@@ -53924,6 +56519,28 @@
         ],
         "defaultValue": "FALSE"
       }
+    ],
+    "returns": [
+      {
+        "id": "hit_location",
+        "type": "location",
+        "plural": false
+      },
+      {
+        "id": "hit_block_location",
+        "type": "location",
+        "plural": false
+      },
+      {
+        "id": "hit_block_face",
+        "type": "text",
+        "plural": false
+      },
+      {
+        "id": "hit_entity_uuid",
+        "type": "text",
+        "plural": false
+      }
     ]
   },
   {
@@ -54124,6 +56741,28 @@
           51
         ],
         "defaultValue": []
+      }
+    ],
+    "returns": [
+      {
+        "id": "variable_for_hit_location",
+        "type": "location",
+        "plural": false
+      },
+      {
+        "id": "variable_for_hit_block_location",
+        "type": "location",
+        "plural": false
+      },
+      {
+        "id": "variable_for_hit_block_face",
+        "type": "text",
+        "plural": false
+      },
+      {
+        "id": "variable_for_hit_entity_uuid",
+        "type": "text",
+        "plural": false
       }
     ],
     "deprecated": true

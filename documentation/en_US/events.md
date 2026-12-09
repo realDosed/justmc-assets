@@ -50,6 +50,7 @@
 | ![entity_kill_entity](../../icons/events/entity_kill_entity.png) | entity_kill_entity | Mob kills another mob | Runs code when a mob kills another mob. | entity | true |  |  |  |
 | ![entity_knockback](../../icons/events/entity_knockback.png) | entity_knockback | Entity Take Knockback | Executes code when an entity is knocked back. | entity | true |  |  |  |
 | ![entity_load_crossbow](../../icons/events/entity_load_crossbow.png) | entity_load_crossbow | Entity Load Crossbow | Triggers when an entity loads a Crossbow. | entity | true |  |  |  |
+| ![entity_lunge](../../icons/events/entity_lunge.png) | entity_lunge | Entity uses a lunge | Executes code when an entity uses spear with the lunge enchantment. | entity | true |  |  |  |
 | ![entity_pickup_item](../../icons/events/entity_pickup_item.png) | entity_pickup_item | Entity pickups an item | Executes code when an entity picks up an item. | entity | true |  |  |  |
 | ![entity_removed_from_world](../../icons/events/entity_removed_from_world.png) | entity_removed_from_world | Entity removed | Executes code when an entity is removed from the world. | entity | false |  |  |  |
 | ![entity_resurrect](../../icons/events/entity_resurrect.png) | entity_resurrect | Entity gets ressurected | Runs code when an entity is resurrected by a Totem of Undying. | entity | true |  | By default, this event is cancelled if the entity is not holding a Totem of Undying. |  |
@@ -141,6 +142,7 @@
 | ![player_left_click](../../icons/events/player_left_click.png) | player_left_click | Player left clicks | Executes code when a player left-clicks. | player | true |  |  |  |
 | ![player_load_crossbow](../../icons/events/player_load_crossbow.png) | player_load_crossbow | Player Load Crossbow | Triggers when the player loads a Crossbow. | player | true | Crossbow |  |  |
 | ![player_location_change](../../icons/events/player_location_change.png) | player_location_change | Player Changes Location | Executes code when a player changes their location (including staying on the same block). | player | true |  |  |  |
+| ![player_lunge](../../icons/events/player_lunge.png) | player_lunge | Player uses lunge | Executes code when a player uses a spear with the lunge enchantment. | player | true |  |  |  |
 | ![player_move](../../icons/events/player_move.png) | player_move | Player moves | Executes code when a player moves. | player | true |  |  |  |
 | ![player_open_advancements_tab](../../icons/events/player_open_advancements_tab.png) | player_open_advancements_tab | Open Advancements | Triggers when the player opens the advancements tab. | player | false |  | The menu can be closed with the "Close Inventory" action. |  |
 | ![player_open_inventory](../../icons/events/player_open_inventory.png) | player_open_inventory | Player opens inventory | Executes code when a player opens their inventory menu. | player | true |  |  |  |

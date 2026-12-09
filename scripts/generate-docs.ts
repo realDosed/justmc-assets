@@ -2,8 +2,8 @@ import { existsSync, promises as fs } from 'fs';
 import fetch from 'node-fetch';
 import path from 'path';
 
-import { info, success, warn } from './common';
-import Action from '../src/types/Action';
+import { info, LOCAL_LOCALIZATION_ROOT, success, warn } from './common';
+import Action, { ActionReturn } from '../src/types/Action';
 import ActionArgument from '../src/types/ActionArgument';
 import Event from '../src/types/Event';
 import GameValue from '../src/types/GameValue';
@@ -80,7 +80,20 @@ const parseProperties = (content: string): Properties => {
   return properties;
 };
 
+const LOCALIZATION_ROOT =
+  LOCAL_LOCALIZATION_ROOT && existsSync(LOCAL_LOCALIZATION_ROOT)
+    ? LOCAL_LOCALIZATION_ROOT
+    : undefined;
+
 const loadLocalization = async (locale: string): Promise<Properties> => {
+  if (LOCALIZATION_ROOT)
+    return parseProperties(
+      await fs.readFile(
+        path.resolve(LOCALIZATION_ROOT, `${locale}.properties`),
+        'utf-8'
+      )
+    );
+
   const response = await fetch(`${LOCALIZATION_URL}/${locale}.properties`);
   if (!response.ok)
     throw new Error(
@@ -117,7 +130,10 @@ const formatActionArgument = (argument: ActionArgument) =>
     ? `${argument.id}: enum<br/>${argument.values
         .map((value) => `&nbsp;&nbsp;- ${markdownCell(value)}`)
         .join('<br/>')}`
-    : `${argument.id}: ${argument.type}`;
+    : `${argument.id}: ${argument.type}${argument.plural ? '[]' : ''}`;
+
+const formatActionReturn = (value: ActionReturn) =>
+  `${value.id}: ${value.type}${value.plural ? '[]' : ''}`;
 
 const iconMarkdown = (type: 'actions' | 'events' | 'game_values', id: string) => {
   const iconAliases: Record<string, string> = {
@@ -220,6 +236,9 @@ const generateActionDocs = async (
         ('args' in action ? action.args : [])
           .map(formatActionArgument)
           .join('<br/>'),
+        (('returns' in action && action.returns) || [])
+          .map(formatActionReturn)
+          .join('<br/>'),
         localizeList(
           properties,
           `creative_plus.action.${action.id}`,
@@ -248,6 +267,7 @@ const generateActionDocs = async (
           'Description',
           'Category/Subcategory',
           'Arguments',
+          'Returns',
           'Works with',
           'Additional info',
           'Status',
@@ -376,6 +396,11 @@ const generateGameValueDocs = async (
 
 (async () => {
   info('loading data and localization...');
+  info(
+    LOCALIZATION_ROOT
+      ? `using local localization: ${LOCALIZATION_ROOT}`
+      : `downloading localization from ${LOCALIZATION_URL}`
+  );
   const [actions, events, values] = await Promise.all([
     loadJson<Action[]>('actions.json'),
     loadJson<Event[]>('events.json'),
