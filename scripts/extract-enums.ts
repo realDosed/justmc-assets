@@ -53,6 +53,13 @@ type KotlinImport = {
 const getImports = (content: string): KotlinImport[] =>
   [...content.matchAll(IMPORT)].map(([, name, alias]) => ({ name, alias }));
 
+/**
+ * Groups of names guessed for a type that isn't imported explicitly (same
+ * package and star imports), one group per usage: only one name of each group
+ * is expected to exist.
+ */
+const guessedNameGroups: string[][] = [];
+
 export const getImportedEnumNames = (content: string, type: string) => {
   const imports = getImports(content);
   const typeStart = type.split('.')[0];
@@ -73,10 +80,15 @@ export const getImportedEnumNames = (content: string, type: string) => {
 
   if (names.size > 0) return [...names];
 
+  // Not imported explicitly: the type is from the same package (which Kotlin
+  // checks first) or from one of the star imports
+  const packageName = content.match(/^\s*package\s+([\w.]+)/m)?.[1];
+  if (packageName) names.add(`${packageName}.${type}`);
   for (const imported of imports)
     if (imported.name.endsWith('.*'))
       names.add(`${imported.name.slice(0, -2)}.${type}`);
 
+  if (names.size > 1) guessedNameGroups.push([...names]);
   return [...names];
 };
 
@@ -763,6 +775,7 @@ export const generateEnumsPatch = async () => {
 
   for (const [type, importedNames] of enumTypes) {
     const candidates = new Map<string, string[]>();
+    const unresolved: string[] = [];
 
     for (const importedName of importedNames) {
       const resolvedName = resolveTypeAlias(importedName, typeAliases);
@@ -771,10 +784,23 @@ export const generateEnumsPatch = async () => {
         new Set([importedName, resolvedName]),
         localEnums
       );
-      if (valuesFromKotlin) {
-        candidates.set(importedName, valuesFromKotlin);
-        continue;
-      }
+      if (valuesFromKotlin) candidates.set(importedName, valuesFromKotlin);
+      else unresolved.push(importedName);
+    }
+    const groups = guessedNameGroups.filter((group) =>
+      group.some((name) => importedNames.has(name))
+    );
+    const isGuess = (name: string) => groups.some((group) => group.includes(name));
+    const isGroupResolved = (name: string) =>
+      groups.some(
+        (group) =>
+          group.includes(name) && group.some((other) => candidates.has(other))
+      );
+
+    for (const importedName of unresolved) {
+      // other guesses are wrong once one of them was found
+      if (isGroupResolved(importedName)) continue;
+      const resolvedName = resolveTypeAlias(importedName, typeAliases);
 
       const resolvedNames = new Set([resolvedName]);
       const localCoreValues = await findMacheEnum(
@@ -794,12 +820,17 @@ export const generateEnumsPatch = async () => {
           : await findPaperEnum(resolvedName, resolvedNames, paperCommit!);
       const sourceValues =
         localCoreValues ?? localDependencyValues ?? paperValues;
-      if (!sourceValues)
+      if (sourceValues) candidates.set(importedName, sourceValues);
+      else if (!isGuess(importedName))
         throw new Error(
           `Could not find enum values for ${importedName} in project or Paper ${SERVER_VERSION} sources`
         );
-      candidates.set(importedName, sourceValues);
     }
+    for (const group of groups)
+      if (!group.some((name) => candidates.has(name)))
+        throw new Error(
+          `Could not find enum values for ${type} (tried ${group.join(', ')}) in project or Paper ${SERVER_VERSION} sources`
+        );
 
     if (candidates.size === 1) {
       const values = candidates.values().next().value as string[];

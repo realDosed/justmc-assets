@@ -52,6 +52,8 @@
     "id": "player_open_advancements_tab",
     "category": "player",
     "cancellable": false,
+    "slot": 10,
+    "page": 1,
     "additionalInfo": [
       "menu_can_be_closed_with_close_inventory_action"
     ]
@@ -60,7 +62,8 @@
     "id": "player_close_advancements_menu",
     "category": "player",
     "cancellable": false,
-    "unused": true
+    "slot": 11,
+    "page": 1
   },
   {
     "id": "player_request_stats",

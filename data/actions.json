@@ -12776,7 +12776,9 @@
         "valueSlots": [
           14
         ],
-        "descriptionSlots": [],
+        "descriptionSlots": [
+          23
+        ],
         "numberType": "int",
         "defaultValue": 1,
         "min": 1,
@@ -24035,6 +24037,158 @@
     ]
   },
   {
+    "id": "player_add_advancement",
+    "name": "add_advancement",
+    "object": "player",
+    "category": "player",
+    "subcategory": "communication",
+    "slot": 8,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "id",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          10
+        ],
+        "descriptionSlots": [
+          19
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "parent",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          11
+        ],
+        "descriptionSlots": [
+          20
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "name",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          13
+        ],
+        "descriptionSlots": [
+          22
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "description",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          14
+        ],
+        "descriptionSlots": [
+          23
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "icon",
+        "plural": false,
+        "type": "item",
+        "valueSlots": [
+          15
+        ],
+        "descriptionSlots": [
+          24
+        ],
+        "defaultValue": "minecraft:book"
+      },
+      {
+        "id": "background",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          16
+        ],
+        "descriptionSlots": [
+          25
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "x",
+        "plural": false,
+        "type": "number",
+        "valueSlots": [
+          28
+        ],
+        "descriptionSlots": [
+          37
+        ],
+        "numberType": "double",
+        "defaultValue": 0,
+        "min": 0
+      },
+      {
+        "id": "y",
+        "plural": false,
+        "type": "number",
+        "valueSlots": [
+          29
+        ],
+        "descriptionSlots": [
+          38
+        ],
+        "numberType": "double",
+        "defaultValue": 0,
+        "min": 0
+      },
+      {
+        "id": "frame",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          41
+        ],
+        "values": [
+          "TASK",
+          "CHALLENGE",
+          "GOAL"
+        ],
+        "defaultValue": "TASK"
+      },
+      {
+        "id": "granted",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          42
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "FALSE"
+      },
+      {
+        "id": "hidden",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          43
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "FALSE"
+      }
+    ]
+  },
+  {
     "id": "player_clear_chat",
     "name": "clear_chat",
     "object": "player",
@@ -24051,7 +24205,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 17,
+    "slot": 21,
     "page": 1,
     "type": "basic",
     "args": []
@@ -24086,7 +24240,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 10,
+    "slot": 14,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24132,7 +24286,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 11,
+    "slot": 15,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24197,7 +24351,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 14,
+    "slot": 18,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24296,12 +24450,96 @@
     ]
   },
   {
+    "id": "player_remove_advancements",
+    "name": "remove_advancements",
+    "object": "player",
+    "category": "player",
+    "subcategory": "communication",
+    "slot": 11,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "id",
+        "plural": true,
+        "type": "text",
+        "valueSlots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "descriptionSlots": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "defaultValue": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
     "id": "player_remove_boss_bar",
     "name": "remove_boss_bar",
     "object": "player",
     "category": "player",
     "subcategory": "communication",
     "slot": 7,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "id",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          13
+        ],
+        "descriptionSlots": [
+          22
+        ],
+        "defaultValue": ""
+      }
+    ]
+  },
+  {
+    "id": "player_select_advancement_tab",
+    "name": "select_advancement_tab",
+    "object": "player",
+    "category": "player",
+    "subcategory": "communication",
+    "slot": 12,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24388,7 +24626,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 8,
+    "slot": 10,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24700,6 +24938,43 @@
     ]
   },
   {
+    "id": "player_set_advancement_granted",
+    "name": "set_advancement_granted",
+    "object": "player",
+    "category": "player",
+    "subcategory": "communication",
+    "slot": 9,
+    "page": 1,
+    "type": "basic",
+    "args": [
+      {
+        "id": "id",
+        "plural": false,
+        "type": "text",
+        "valueSlots": [
+          12
+        ],
+        "descriptionSlots": [
+          21
+        ],
+        "defaultValue": ""
+      },
+      {
+        "id": "granted",
+        "plural": false,
+        "type": "enum",
+        "valueSlots": [
+          14
+        ],
+        "values": [
+          "TRUE",
+          "FALSE"
+        ],
+        "defaultValue": "TRUE"
+      }
+    ]
+  },
+  {
     "id": "player_set_boss_bar",
     "name": "set_boss_bar",
     "object": "player",
@@ -24805,7 +25080,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 18,
+    "slot": 22,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24869,7 +25144,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 9,
+    "slot": 13,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24944,7 +25219,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 20,
+    "slot": 24,
     "page": 1,
     "type": "basic",
     "args": []
@@ -24955,7 +25230,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 15,
+    "slot": 19,
     "page": 1,
     "type": "basic",
     "args": [
@@ -24979,7 +25254,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 16,
+    "slot": 20,
     "page": 1,
     "type": "basic",
     "args": [
@@ -25003,7 +25278,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 19,
+    "slot": 23,
     "page": 1,
     "type": "basic",
     "args": []
@@ -25014,7 +25289,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 12,
+    "slot": 16,
     "page": 1,
     "type": "basic",
     "args": [
@@ -25062,7 +25337,7 @@
     "object": "player",
     "category": "player",
     "subcategory": "communication",
-    "slot": 13,
+    "slot": 17,
     "page": 1,
     "type": "basic",
     "args": [
@@ -43736,8 +44011,8 @@
           "X",
           "Y",
           "Z",
-          "PITCH",
-          "YAW"
+          "YAW",
+          "PITCH"
         ],
         "defaultValue": "X"
       }

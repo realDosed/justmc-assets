@@ -527,6 +527,11 @@
     "STORED",
     "BOTH"
   ],
+  "PlayerSendAdvancementAction.Frame": [
+    "TASK",
+    "CHALLENGE",
+    "GOAL"
+  ],
   "BossBar.Color": [
     "PINK",
     "BLUE",
@@ -560,6 +565,10 @@
     "SOLID",
     "HOLLOW",
     "WIREFRAME"
+  ],
+  "UnitsOfMeasurement": [
+    "POINTS",
+    "DISTANCE"
   ],
   "WeatherType": [
     "DOWNFALL",
@@ -609,6 +618,15 @@
     "EASE_IN_BOUNCE",
     "EASE_OUT_BOUNCE",
     "EASE_IN_OUT_BOUNCE"
+  ],
+  "AngleUnit": [
+    "DEGREES",
+    "RADIANS"
+  ],
+  "VectorComponent": [
+    "X",
+    "Y",
+    "Z"
   ],
   "Boolean": [
     "TRUE",
